@@ -80,4 +80,4 @@ jobs:
           git fetch --depth 1 origin "$D" 2>/dev/null && git checkout -B "$D" FETCH_HEAD || git checkout --orphan "$D"
           git rm -rq --cached . 2>/dev/null || true
           mkdir -p teslim && mv "${{ inputs.ad }}.mp4" teslim/
-          git add -f "teslim/${{ inputs.ad }}.mp4" && git commit -qm "blender: ${{ inputs.ad }}" && git push -q origin "HEAD:$D"
+          git sparse-checkout disable 2>/dev/null || true; git add -f "teslim/${{ inputs.ad }}.mp4" && git commit -qm "blender: ${{ inputs.ad }}" && git push -q origin "HEAD:$D"
