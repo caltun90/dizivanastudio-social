@@ -1,0 +1,83 @@
+name: blender-render
+# Blender (Cycles, CPU) ile kare kare paralel render. GPU gerekmez; depo herkese acik oldugu icin Actions dakikasi ucretsiz.
+# Tetikleme: gh workflow run blender-render.yml -f sahne=blender/sahne_demo.py -f kareler=1-72 -f parca=12
+on:
+  workflow_dispatch:
+    inputs:
+      sahne:       { description: 'Sahne betigi (depo kokune gore)', required: true, default: 'blender/sahne_demo.py' }
+      kareler:     { description: 'Kare araligi (bas-son)', required: true, default: '1-72' }
+      parca:       { description: 'Paralel is sayisi (en fazla 20)', required: true, default: '12' }
+      cozunurluk:  { description: 'GxY', required: true, default: '1080x1920' }
+      ornek:       { description: 'Cycles ornek sayisi', required: true, default: '40' }
+      fps:         { description: 'Kare hizi', required: true, default: '24' }
+      ad:          { description: 'Cikti dosya adi (uzantisiz)', required: true, default: 'blender-demo' }
+      dal:         { description: 'Teslim dali', required: true, default: 'render/blender' }
+permissions:
+  contents: write
+concurrency:
+  group: blender-${{ inputs.ad }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parcalar: ${{ steps.p.outputs.parcalar }}
+    steps:
+      - id: p
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          n = max(1, min(20, int("${{ inputs.parca }}")))
+          print("parcalar=" + json.dumps(list(range(n))))
+          PY
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        i: ${{ fromJson(needs.plan.outputs.parcalar) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: blender, fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/pip, key: bpy-5.3.0-py313 }
+      - run: pip install bpy==5.3.0
+      - name: Render
+        run: |
+          B=$(echo "${{ inputs.kareler }}" | cut -d- -f1); E=$(echo "${{ inputs.kareler }}" | cut -d- -f2)
+          N=${{ inputs.parca }}; I=${{ matrix.i }}
+          TOP=$((E-B+1)); PAY=$(( (TOP+N-1)/N ))
+          S=$((B+I*PAY)); SON=$((S+PAY-1)); [ $SON -gt $E ] && SON=$E
+          if [ $S -le $E ]; then
+            python3 "${{ inputs.sahne }}" --frames $S-$SON --res ${{ inputs.cozunurluk }} --samples ${{ inputs.ornek }} --out "kareler/k_####.png"
+          fi
+          mkdir -p kareler
+      - uses: actions/upload-artifact@v4
+        with: { name: 'kareler-${{ matrix.i }}', path: kareler/, retention-days: 3, if-no-files-found: ignore }
+  birlestir:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1, sparse-checkout: blender }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'kareler-*', path: kareler, merge-multiple: true }
+      - name: MP4
+        run: |
+          sudo apt-get -qq install -y ffmpeg >/dev/null
+          ILK=$(ls kareler | sort | head -1 | sed 's/k_\([0-9]*\).png/\1/')
+          ffmpeg -loglevel error -y -framerate ${{ inputs.fps }} -start_number $((10#$ILK)) -i kareler/k_%04d.png \
+            -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -movflags +faststart "${{ inputs.ad }}.mp4"
+          ls -la "${{ inputs.ad }}.mp4"
+      - name: Teslim dalina yaz
+        run: |
+          git config user.name "blender-render"; git config user.email "actions@users.noreply.github.com"
+          D="${{ inputs.dal }}"
+          git fetch --depth 1 origin "$D" 2>/dev/null && git checkout -B "$D" FETCH_HEAD || git checkout --orphan "$D"
+          git rm -rq --cached . 2>/dev/null || true
+          mkdir -p teslim && mv "${{ inputs.ad }}.mp4" teslim/
+          git add -f "teslim/${{ inputs.ad }}.mp4" && git commit -qm "blender: ${{ inputs.ad }}" && git push -q origin "HEAD:$D"
