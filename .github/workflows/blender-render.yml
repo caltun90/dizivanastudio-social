@@ -12,8 +12,10 @@ on:
       fps:         { description: 'Kare hizi', required: true, default: '24' }
       ad:          { description: 'Cikti dosya adi (uzantisiz)', required: true, default: 'blender-demo' }
       dal:         { description: 'Teslim dali', required: true, default: 'render/blender' }
+      kareler_run: { description: 'Doluysa render atlanir, bu calismanin kareleri birlestirilir (yarim kalan is icin)', required: false, default: '' }
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: blender-${{ inputs.ad }}
   cancel-in-progress: false
@@ -32,6 +34,7 @@ jobs:
           PY
   render:
     needs: plan
+    if: inputs.kareler_run == ''
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
@@ -60,12 +63,13 @@ jobs:
         with: { name: 'kareler-${{ matrix.i }}', path: kareler/, retention-days: 3, if-no-files-found: ignore }
   birlestir:
     needs: render
+    if: always() && (needs.render.result == 'success' || needs.render.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1, sparse-checkout: blender }
       - uses: actions/download-artifact@v4
-        with: { pattern: 'kareler-*', path: kareler, merge-multiple: true }
+        with: { pattern: 'kareler-*', path: kareler, merge-multiple: true, run-id: '${{ inputs.kareler_run || github.run_id }}', github-token: '${{ github.token }}' }
       - name: MP4
         run: |
           sudo apt-get -qq install -y ffmpeg >/dev/null
