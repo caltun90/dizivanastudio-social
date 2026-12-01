@@ -19,9 +19,9 @@ Model, doku ya da logo indirilmez; her şey kodla üretilir. Gerçek kişi, teli
 |---|---|---|
 | 360x640 | 24 | ~16 sn |
 | 432x768 | 20 | ~20 sn |
-| 1080x1920 | 40 | ~3,6 dk (2 CPU); Actions 4 CPU tahmini ~2 dk (henüz ölçülmedi) |
+| 1080x1920 | 40 | ~3,6 dk (2 CPU); Actions'ta ~2,2 dk (ölçüldü) |
 
-Hesap: 3 sn'lik kanca = 72 kare. Actions'ta 12 paralel işle 1080x1920'de tahminen 15-25 dakika. 3 dakikalık bölümün tamamı (4.320 kare) Actions'ta bile saatler sürer; bu yüzden **tam bölüm Blender'da render edilmez.**
+Hesap: 3 sn'lik kanca = 72 kare. Actions'ta 12 paralel işle 1080x1920'de her iş 6 kare, iş başına ~16 dk (kurulum dahil), toplam ~20-30 dk. 3 dakikalık bölümün tamamı (4.320 kare) Actions'ta bile saatler sürer; bu yüzden **tam bölüm Blender'da render edilmez.**
 
 ## Kullanım kuralları
 1. Kanca planı (ilk 2-3 sn) ve kapak karesi için Blender, kalan planlar `yumurta/` motoruyla. İki motorun karakterleri aynı LOOK renklerini kullanır.
