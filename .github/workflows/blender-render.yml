@@ -79,10 +79,14 @@ jobs:
             -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -movflags +faststart "${{ inputs.ad }}.mp4"
           ls -la "${{ inputs.ad }}.mp4"
       - name: Teslim dalina yaz
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "blender-render"; git config user.email "actions@users.noreply.github.com"
-          D="${{ inputs.dal }}"
-          git fetch --depth 1 origin "$D" 2>/dev/null && git checkout -B "$D" FETCH_HEAD || git checkout --orphan "$D"
-          git rm -rq --cached . 2>/dev/null || true
-          mkdir -p teslim && mv "${{ inputs.ad }}.mp4" teslim/
-          git sparse-checkout disable 2>/dev/null || true; git add -f "teslim/${{ inputs.ad }}.mp4" && git commit -qm "blender: ${{ inputs.ad }}" && git push -q origin "HEAD:$D"
+          D="${{ inputs.dal }}"; W=$(mktemp -d); U="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
+          # teslim dali yalnizca teslim/ klasorunu tutar; depo dosyalari bu dala girmez
+          git clone -q --depth 1 --branch "$D" "$U" "$W" 2>/dev/null || { git init -q "$W"; git -C "$W" checkout -q -b "$D"; git -C "$W" remote add origin "$U"; }
+          mkdir -p "$W/teslim"
+          cp "${{ inputs.ad }}.mp4" "$W/teslim/"
+          cd "$W"; git config user.name "github-actions"; git config user.email "actions@users.noreply.github.com"
+          git add teslim; git commit -qm "blender: ${{ inputs.ad }}" || { echo "teslim edilecek dosya yok"; exit 0; }
+          git push -q origin "HEAD:$D"
