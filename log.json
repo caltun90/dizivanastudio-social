@@ -367,7 +367,7 @@
   "dikey": "videos/2026-12-08-yaprak-b01-istifa-dikey.mp4",
   "yatay": "videos/2026-12-08-yaprak-b01-istifa-yatay.mp4",
   "video_dal": null,
-  "sure_sn": 123,
+  "sure_sn": 148,
   "yayin_gunu": "2027-01-01",
   "playlist": null,
   "dikey_youtube": null,
@@ -375,6 +375,7 @@
   "instagram_post": null,
   "tiktok_post": null,
   "durum": "onay_bekliyor",
-  "stil": "cizgi (cizgi/motor.py, yumurta/stories/yaprak-b01/cizgi.py)"
+  "stil": "cizgi (cizgi/motor.py, yumurta/stories/yaprak-b01/cizgi.py)",
+  "ses": "gemini-3.1-flash-tts, yönetmen notlu; A Enceladus, H Pulcherrima, Y Laomedeia, S Puck (Cem D örneğini seçti)"
  }
 ]
