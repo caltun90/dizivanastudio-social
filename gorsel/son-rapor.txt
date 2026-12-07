@@ -1,5 +1,2 @@
-TAMAM karakter/yaprak-hayriye/dur-yeni.png (gpt-image-2.6-sunburst)
-TAMAM karakter/yaprak-sevket/dur-yeni.png (gpt-image-2.6-sunburst)
-TAMAM karakter/yaprak-leyla/dur-yeni.png (gpt-image-2.6-sunburst)
-TAMAM karakter/yaprak-necla/dur-yeni.png (gpt-image-2.6-sunburst)
-TAMAM karakter/yaprak-leman/dur-yeni.png (gpt-image-2.6-sunburst)
+HATA karakter/yaprak-leman/suslu.png: gpt-image-2.6-sunburst 429: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
+HATA karakter/yaprak-hayriye/kizgin.png: gpt-image-2.6-sunburst 429: You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
