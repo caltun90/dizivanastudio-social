@@ -80,37 +80,36 @@ SEQ = [
     ('scene', 8),
     ('beat', 'end', 6.0),
 ]
-VOICES = {'A': 'Alnilam', 'H': 'Kore', 'S': 'Puck', 'Y': 'Laomedeia', 'M': 'Sadachbia', 'E': 'Autonoe', 'N': 'Sadaltager'}   # 8 Aralik: daha canli sesler (Cem)
+VOICES = {'A': 'Enceladus', 'H': 'Pulcherrima', 'S': 'Puck', 'Y': 'Laomedeia', 'M': 'Sadachbia', 'E': 'Autonoe', 'N': 'Sadaltager'}   # 8 Aralik: Cem D örneğini seçti (nefesli Ali Rıza)
 NAMES = {'A': 'Ali Rıza', 'H': 'Hayriye', 'S': 'Şevket', 'Y': 'Leyla', 'M': 'Muzaffer', 'E': 'Leman', 'N': 'Anlatıcı'}
-_DIZI = ('Türkçe bir aile dramı çizgi dizisinden replikler seslendir; olay 1920lerin İstanbulunda, eski bir konakta ve bir yazıhanede geçiyor. '
-         'Doğal, inandırıcı, abartısız; tiyatro gibi değil, gerçek bir aile gibi konuş. ')
-_A = 'Ali Rıza Bey ellilerinde, dürüst, gururlu ve yorgun bir adam: ağır, alçak, kısa ve kararlı konuşur, sesini hiç yükseltmez. '
-_M = 'Muzaffer Bey kırklarında, şişman, rahat ve kendinden emin bir iş adamı: kibar ama biraz alaycı, eski hocasına saygılı görünür. '
-_E = 'Leman yirmili yaşlarında genç bir kadın: önce ürkek ve muhtaç, sonra savunmacı ve meydan okuyan. '
-_H = 'Hayriye Hanım ellilerinde, sabrı tükenmiş bir anne: sitemkâr, keskin, sonunda öfkeyle yükselen bir sesle konuşur; oğlunu övünce sesi yumuşar ve gururlanır. '
-_Y = 'Leyla on dokuz yaşında, şımarık ve hevesli bir genç kız. '
-_S = 'Şevket yirmi beş yaşında, iyi kalpli, biraz çekingen bir genç adam: önce tereddütlü, sonra müjdeyi verirken umutlu. '
-_SON = 'Her replikten sonra bir saniye dur.'
+_DIZI = ("Bu bir radyo tiyatrosu kaydı. 1920'ler İstanbul'unda, eski bir konakta ve bir yazıhanede geçen bir aile dramı. "
+         'Oyuncular metni okumuyor, sahneyi gerçekten yaşıyor: doğal nefesler, duraksamalar, sesin titremesi, öfkede yükselme, '
+         'kırgınlıkta kısılma. Düz okuma, spiker tonu ve robotik vurgu yok. ')
+_A = 'Ali Rıza: altmışlarında, yorgun, onuru kırılmış ama dik duran bir baba; çoğu zaman alçak ve bitkin, gerektiğinde kısa ve kararlı. '
+_M = 'Muzaffer: kırklarında, şişman, rahat ve kendinden emin bir iş adamı; kibar ama alaycı, eski hocasına saygılı görünür. '
+_E = 'Leman: yirmili yaşlarında genç bir kadın; önce ürkek ve muhtaç, sonra savunmacı ve meydan okuyan. '
+_H = 'Hayriye: elli yaşlarında, borçtan bunalmış anne; sitemkâr, öfkede bağıran, acı ve hırçın; oğlunu övünce sesi yumuşar ve gururlanır. '
+_Y = 'Leyla: on dokuz yaşında şımarık kız; mızmız, dudak büken, ağlamaklı. '
+_S = 'Şevket: yirmi altı yaşında, iyi kalpli oğul; müjdeyi verirken nefes nefese ve sevinçli, babasını teselli ederken şefkatli. '
+_SON = 'Her replikten sonra kısa bir an dur.'
 GROUPS = {
-    'am1': dict(ids=['m1', 'a3', 'm5', 'a14'],
-                style=_DIZI + _A + _M + 'Muzaffer eski hocasını içtenlikle karşılar, biraz da gösterişle. ' + _SON),
-    'am2': dict(ids=['m2', 'a8', 'm3', 'a9', 'm4', 'a10'],
-               style=_DIZI + _A + _M + 'Ali Rıza "Bu istifamdır, Muzaffer Bey." cümlesini sakin ama kesin, "Doymasın." kelimesini kısa ve soğuk söyler. ' + _SON),
+    'am': dict(ids=['m1', 'a3', 'm5', 'a14', 'm2', 'a8', 'm3', 'a9', 'm4', 'a10'],
+               style=_DIZI + _A + _M + 'Önce Muzaffer hocasını içtenlikle, biraz gösterişle karşılar. Sonra istifa sahnesi: Ali Rıza '
+                     '"Bu istifamdır, Muzaffer Bey!" cümlesini titreyen bir öfkeyle ama kesin, "Doymasın!" kelimesini kısa ve soğuk söyler; '
+                     'Muzaffer "Bir kız yüzünden mi, hocam?!" cümlesini şaşkın ve iğneleyici söyler. ' + _SON),
     'ae': dict(ids=['e1', 'a4', 'e2', 'a5', 'e3', 'a6', 'e4', 'a7'],
                style=_DIZI + _A + _E + 'Leman "Babam öldü." derken sesi titrer; "Amca! Siz gitmemiş miydiniz?" cümlesini yakalanmış gibi telaşla söyler. '
-                     'Ali Rıza "Herkes yaşasın. Sen yaşama." cümlesini yavaş, kırgın ve kararlı söyler. ' + _SON),
-    'ah1': dict(ids=['h1', 'a1', 'h5', 'a13'],
-                style=_DIZI + _A + _H + 'Bu bir sabah kahvaltısı: Hayriye sitemkâr ama sakin, Ali Rıza yatıştırıcı. ' + _SON),
-    'ah2': dict(ids=['h2', 'a11', 'h3', 'a12', 'h4', 'a2'],
-                style=_DIZI + _A + _H + 'Ali Rıza "Bugün istifa ettim." cümlesini sakin ve alçak sesle, Hayriye "Haysiyetle kasabın borcu ödenmiyor, Ali Rıza!" cümlesini öfkeyle söyler. ' + _SON),
+                     'Ali Rıza "Herkes yaşasın. Sen yaşama!" cümlesini kırgın, yavaş ve kararlı söyler. ' + _SON),
+    'ah': dict(ids=['h1', 'a1', 'h5', 'a13', 'h2', 'a11', 'h3', 'a12', 'h4', 'a2'],
+               style=_DIZI + _A + _H + 'Önce sabah: Hayriye sitemkâr, Ali Rıza yatıştırıcı. Sonra akşam: Ali Rıza "Bugün istifa ettim." cümlesini alçak ve bitkin; '
+                     'Hayriye önce şaşkın, sonra "Haysiyetle kasabın borcu ödenmiyor, Ali Rıza!" cümlesini bağırarak, acıyla söyler; '
+                     '"Aferin oğluma!" derken sesi sevinçle yumuşar. ' + _SON),
     'ys': dict(ids=['y1', 's1', 'y2', 's2', 'y3'],
-               style=_DIZI + _Y + _S + 'Leyla "Hep önce borçlar." cümlesini dudak bükerek, "Ya bayram elbiselerimiz?" cümlesini sızlanarak söyler. '
-                     'Şevket "Baba, sen hiç üzülme." cümlesini şefkatle, alçak sesle söyler. ' + _SON),
-    'na': dict(ids=['n1', 'n2'],
-               style='Bir aile dramının anlatıcısı olarak, sakin, sıcak, ağırbaşlı ve hafif hüzünlü bir sesle oku. '
-                     'Her paragraftan sonra belirgin biçimde, yaklaşık bir saniye dur:'),
-    'nb': dict(ids=['n3', 'n4'],
-              style='Bir aile dramının anlatıcısı olarak, sakin, sıcak, ağırbaşlı ve hafif hüzünlü bir sesle oku. '
+               style=_DIZI + _Y + _S + 'Leyla "Ya bayram elbiselerimiz?" cümlesini ağlamaklı söyler. Şevket "Anne, baba! Bir bankada iş buldum." '
+                     'cümlesini kapıdan nefes nefese, sevinçle; "Baba, sen hiç üzülme." cümlesini şefkatle, alçak sesle söyler. ' + _SON),
+    'n': dict(ids=['n1', 'n2', 'n3', 'n4'],
+              style="Bir radyo tiyatrosunun anlatıcısı: 1920'ler İstanbul'unda geçen bir aile dramını sıcak, ağırbaşlı, hafif hüzünlü ve "
+                    'merak uyandıran bir sesle, nefesleri ve duraksamaları doğal bırakarak anlatır; düz okuma yok. '
                     'Her paragraftan sonra belirgin biçimde, yaklaşık bir saniye dur:'),
 }
 GAP_SCALE = 0.8
