@@ -1,4 +1,81 @@
 {
  "_not": "Ali Rıza Bey (Yaprak Dökümü). Koordinatlar orijinal PNG pikseli. gozler: [x, y, yaricap_x, yaricap_y] (gozun beyazi), ten: ten rengi ornegi, agiz: [x, y, genislik, aci].",
- "dur": {"gozler": [[465, 211, 38, 17], [562, 211, 38, 17]], "ten": [510, 342], "agiz": [516, 319, 54, 0]}
+ "dur": {
+  "gozler": [
+   [
+    465,
+    211,
+    38,
+    17
+   ],
+   [
+    562,
+    211,
+    38,
+    17
+   ]
+  ],
+  "ten": [
+   510,
+   342
+  ],
+  "agiz": [
+   516,
+   319,
+   54,
+   0
+  ]
+ },
+ "uzgun": {
+  "gozler": [
+   [
+    463,
+    258,
+    35,
+    19
+   ],
+   [
+    563,
+    258,
+    35,
+    19
+   ]
+  ],
+  "ten": [
+   465,
+   362
+  ],
+  "agiz": [
+   515,
+   349,
+   44,
+   0
+  ]
+ },
+ "sert": {
+  "gozler": [
+   [
+    463,
+    221,
+    35,
+    19
+   ],
+   [
+    563,
+    221,
+    35,
+    19
+   ]
+  ],
+  "ten": [
+   465,
+   337
+  ],
+  "agiz": [
+   516,
+   308,
+   50,
+   0
+  ]
+ }
 }
