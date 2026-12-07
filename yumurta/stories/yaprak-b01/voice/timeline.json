@@ -1,0 +1,471 @@
+{
+ "total": 150.935,
+ "lines": [
+  {
+   "id": "k1",
+   "spk": "A",
+   "text": "Bu istifamdır, Muzaffer Bey.",
+   "hl": [
+    "istifamdır,"
+   ],
+   "start": 0.0,
+   "end": 1.964
+  },
+  {
+   "id": "k2",
+   "spk": "M",
+   "text": "Bir kız yüzünden mi, hocam?",
+   "hl": [
+    "kız"
+   ],
+   "start": 2.214,
+   "end": 3.411
+  },
+  {
+   "id": "n1",
+   "spk": "N",
+   "text": "Birkaç hafta önce. Bağlarbaşı, eski bir konak.",
+   "hl": [
+    "Birkaç",
+    "hafta",
+    "önce."
+   ],
+   "start": 6.791,
+   "end": 10.145
+  },
+  {
+   "id": "n2",
+   "spk": "N",
+   "text": "Ali Rıza Bey ömrü boyunca rüşvet almamış, doğruluğu yüzünden memuriyeti bırakmıştı.",
+   "hl": [
+    "rüşvet",
+    "doğruluğu"
+   ],
+   "start": 10.525,
+   "end": 16.074
+  },
+  {
+   "id": "h1",
+   "spk": "H",
+   "text": "Ali Rıza, bu ev böyle geçinmez. Borçlar birikti.",
+   "hl": [
+    "Borçlar"
+   ],
+   "start": 16.514,
+   "end": 20.645
+  },
+  {
+   "id": "a1",
+   "spk": "A",
+   "text": "Merak etme Hayriye. Eski öğrencim Muzaffer bana iş verdi.",
+   "hl": [
+    "Muzaffer",
+    "iş"
+   ],
+   "start": 21.025,
+   "end": 25.29
+  },
+  {
+   "id": "y1",
+   "spk": "Y",
+   "text": "Maaşı iyi mi babacığım?",
+   "hl": [
+    "Maaşı"
+   ],
+   "start": 25.67,
+   "end": 26.945
+  },
+  {
+   "id": "a2",
+   "spk": "A",
+   "text": "İyi kızım. Ama önce borçlar.",
+   "hl": [
+    "borçlar."
+   ],
+   "start": 27.255,
+   "end": 29.308
+  },
+  {
+   "id": "y2",
+   "spk": "Y",
+   "text": "Hep önce borçlar.",
+   "hl": [
+    "Hep"
+   ],
+   "start": 29.688,
+   "end": 30.987
+  },
+  {
+   "id": "h5",
+   "spk": "H",
+   "text": "Kızların çeyizi de var, unutma.",
+   "hl": [
+    "çeyizi"
+   ],
+   "start": 31.367,
+   "end": 33.41
+  },
+  {
+   "id": "a13",
+   "spk": "A",
+   "text": "Unutmadım, Hayriye. Ben hiçbir şeyi unutmam.",
+   "hl": [
+    "hiçbir",
+    "şeyi"
+   ],
+   "start": 33.79,
+   "end": 36.932
+  },
+  {
+   "id": "m1",
+   "spk": "M",
+   "text": "Hocam! Sizin gibi namuslu bir adam bu şirketin şerefidir.",
+   "hl": [
+    "namuslu",
+    "şerefidir."
+   ],
+   "start": 39.032,
+   "end": 42.943
+  },
+  {
+   "id": "a3",
+   "spk": "A",
+   "text": "Estağfurullah. Ben işimi yaparım, o kadar.",
+   "hl": [
+    "işimi"
+   ],
+   "start": 43.323,
+   "end": 45.793
+  },
+  {
+   "id": "m5",
+   "spk": "M",
+   "text": "Size en güzel masayı ayırdım, hocam.",
+   "hl": [
+    "masayı"
+   ],
+   "start": 46.173,
+   "end": 48.362
+  },
+  {
+   "id": "a14",
+   "spk": "A",
+   "text": "Masa değil, iş önemli.",
+   "hl": [
+    "iş"
+   ],
+   "start": 48.742,
+   "end": 50.227
+  },
+  {
+   "id": "e1",
+   "spk": "E",
+   "text": "Ali Rıza Amca... Babam öldü. Bana bir iş lazım.",
+   "hl": [
+    "öldü.",
+    "iş"
+   ],
+   "start": 53.807,
+   "end": 56.983
+  },
+  {
+   "id": "a4",
+   "spk": "A",
+   "text": "Muzaffer, bu çocuğa bir iş verelim.",
+   "hl": [
+    "iş",
+    "verelim."
+   ],
+   "start": 57.363,
+   "end": 59.716
+  },
+  {
+   "id": "m2",
+   "spk": "M",
+   "text": "Sizin hatırınız için, hocam. Yarın başlasın.",
+   "hl": [
+    "hatırınız"
+   ],
+   "start": 60.096,
+   "end": 62.348
+  },
+  {
+   "id": "n3",
+   "spk": "N",
+   "text": "Bir ayda Leman değişti. Yeni elbiseler, inci kolye, ipek eldiven.",
+   "hl": [
+    "inci",
+    "kolye,"
+   ],
+   "start": 65.328,
+   "end": 71.212
+  },
+  {
+   "id": "a5",
+   "spk": "A",
+   "text": "Leman, bu kolye senin maaşınla alınmaz.",
+   "hl": [
+    "maaşınla"
+   ],
+   "start": 71.592,
+   "end": 74.47
+  },
+  {
+   "id": "e2",
+   "spk": "E",
+   "text": "Hediye, amca. Siz merak etmeyin.",
+   "hl": [
+    "Hediye,"
+   ],
+   "start": 74.85,
+   "end": 77.373
+  },
+  {
+   "id": "e3",
+   "spk": "E",
+   "text": "Amca! Siz gitmemiş miydiniz?",
+   "hl": [
+    "gitmemiş"
+   ],
+   "start": 82.413,
+   "end": 84.504
+  },
+  {
+   "id": "a6",
+   "spk": "A",
+   "text": "Kızım, bu yol yol değil. Rahmetli babana ne derim?",
+   "hl": [
+    "yol",
+    "değil."
+   ],
+   "start": 84.884,
+   "end": 88.475
+  },
+  {
+   "id": "e4",
+   "spk": "E",
+   "text": "Devir değişti, amca. Herkes böyle yaşıyor.",
+   "hl": [
+    "Devir",
+    "değişti,"
+   ],
+   "start": 88.855,
+   "end": 91.858
+  },
+  {
+   "id": "a7",
+   "spk": "A",
+   "text": "Herkes yaşasın. Sen yaşama.",
+   "hl": [
+    "Sen",
+    "yaşama."
+   ],
+   "start": 92.238,
+   "end": 94.573
+  },
+  {
+   "id": "a8",
+   "spk": "A",
+   "text": "Bu istifamdır, Muzaffer Bey.",
+   "hl": [
+    "istifamdır,"
+   ],
+   "start": 95.323,
+   "end": 97.287
+  },
+  {
+   "id": "m3",
+   "spk": "M",
+   "text": "Bir kız yüzünden mi, hocam?",
+   "hl": [
+    "kız"
+   ],
+   "start": 97.667,
+   "end": 98.865
+  },
+  {
+   "id": "a9",
+   "spk": "A",
+   "text": "Kız yüzünden değil. Aynaya bakabilmek için.",
+   "hl": [
+    "Aynaya"
+   ],
+   "start": 99.245,
+   "end": 102.023
+  },
+  {
+   "id": "m4",
+   "spk": "M",
+   "text": "Bu devirde namusla karın doymaz, hocam.",
+   "hl": [
+    "namusla",
+    "doymaz,"
+   ],
+   "start": 102.403,
+   "end": 104.505
+  },
+  {
+   "id": "a10",
+   "spk": "A",
+   "text": "Doymasın.",
+   "hl": [
+    "Doymasın."
+   ],
+   "start": 104.885,
+   "end": 105.384
+  },
+  {
+   "id": "a11",
+   "spk": "A",
+   "text": "Bugün istifa ettim.",
+   "hl": [
+    "istifa"
+   ],
+   "start": 107.964,
+   "end": 109.682
+  },
+  {
+   "id": "h2",
+   "spk": "H",
+   "text": "Ne? Bu evi dürüstlükle mi doyuracaksın?",
+   "hl": [
+    "dürüstlükle"
+   ],
+   "start": 111.802,
+   "end": 114.783
+  },
+  {
+   "id": "y3",
+   "spk": "Y",
+   "text": "Ya bayram elbiselerimiz?",
+   "hl": [
+    "elbiselerimiz?"
+   ],
+   "start": 115.163,
+   "end": 116.681
+  },
+  {
+   "id": "a12",
+   "spk": "A",
+   "text": "Elbise değil bu, kızım. Haysiyet.",
+   "hl": [
+    "Haysiyet."
+   ],
+   "start": 117.061,
+   "end": 119.538
+  },
+  {
+   "id": "h3",
+   "spk": "H",
+   "text": "Haysiyetle kasabın borcu ödenmiyor, Ali Rıza!",
+   "hl": [
+    "kasabın",
+    "borcu"
+   ],
+   "start": 119.918,
+   "end": 123.461
+  },
+  {
+   "id": "s1",
+   "spk": "S",
+   "text": "Anne, baba... Bir bankada iş buldum. Yarın başlıyorum.",
+   "hl": [
+    "bankada",
+    "iş"
+   ],
+   "start": 124.021,
+   "end": 127.667
+  },
+  {
+   "id": "h4",
+   "spk": "H",
+   "text": "Aferin oğluma! Bu evin direği artık sensin.",
+   "hl": [
+    "direği"
+   ],
+   "start": 129.787,
+   "end": 133.041
+  },
+  {
+   "id": "s2",
+   "spk": "S",
+   "text": "Baba, sen hiç üzülme.",
+   "hl": [
+    "üzülme."
+   ],
+   "start": 133.421,
+   "end": 134.982
+  },
+  {
+   "id": "n4",
+   "spk": "N",
+   "text": "O akşam sofrada herkes Şevket'e baktı. Evin reisi değişmişti.",
+   "hl": [
+    "reisi",
+    "değişmişti."
+   ],
+   "start": 135.482,
+   "end": 140.585
+  }
+ ],
+ "beats": {
+  "title": [
+   3.791,
+   6.791
+  ],
+  "giris": [
+   37.432,
+   39.032
+  ],
+  "hesap": [
+   50.607,
+   52.607
+  ],
+  "kapi": [
+   52.607,
+   53.807
+  ],
+  "ay": [
+   62.728,
+   65.328
+  ],
+  "aksam": [
+   77.813,
+   80.013
+  ],
+  "gordu": [
+   80.013,
+   82.413
+  ],
+  "cikis": [
+   105.764,
+   107.964
+  ],
+  "sessiz": [
+   109.802,
+   111.802
+  ],
+  "bakis": [
+   127.787,
+   129.787
+  ],
+  "yaprak": [
+   141.335,
+   143.935
+  ],
+  "end": [
+   143.935,
+   150.935
+  ]
+ },
+ "scenes": {
+  "1": 0.0,
+  "2": 6.791,
+  "3": 37.432,
+  "4": 65.328,
+  "5": 80.013,
+  "6": 95.323,
+  "7": 107.964,
+  "8": 143.935
+ }
+}

@@ -1,0 +1,2042 @@
+{
+"words": [
+{
+"word": "Bu",
+"start": 0.0,
+"end": 0.259,
+"spk": "A",
+"line": "k1",
+"hl": false
+},
+{
+"word": "istifamdır,",
+"start": 0.259,
+"end": 1.075,
+"spk": "A",
+"line": "k1",
+"hl": true
+},
+{
+"word": "Muzaffer",
+"start": 1.075,
+"end": 1.705,
+"spk": "A",
+"line": "k1",
+"hl": false
+},
+{
+"word": "Bey.",
+"start": 1.705,
+"end": 1.964,
+"spk": "A",
+"line": "k1",
+"hl": false
+},
+{
+"word": "Bir",
+"start": 2.214,
+"end": 2.382,
+"spk": "M",
+"line": "k2",
+"hl": false
+},
+{
+"word": "kız",
+"start": 2.382,
+"end": 2.549,
+"spk": "M",
+"line": "k2",
+"hl": true
+},
+{
+"word": "yüzünden",
+"start": 2.549,
+"end": 2.956,
+"spk": "M",
+"line": "k2",
+"hl": false
+},
+{
+"word": "mi,",
+"start": 2.956,
+"end": 3.124,
+"spk": "M",
+"line": "k2",
+"hl": false
+},
+{
+"word": "hocam?",
+"start": 3.124,
+"end": 3.411,
+"spk": "M",
+"line": "k2",
+"hl": false
+},
+{
+"word": "Birkaç",
+"start": 6.791,
+"end": 7.243,
+"spk": "N",
+"line": "n1",
+"hl": true
+},
+{
+"word": "hafta",
+"start": 7.243,
+"end": 7.695,
+"spk": "N",
+"line": "n1",
+"hl": true
+},
+{
+"word": "önce.",
+"start": 7.695,
+"end": 8.148,
+"spk": "N",
+"line": "n1",
+"hl": true
+},
+{
+"word": "Bağlarbaşı,",
+"start": 8.148,
+"end": 8.977,
+"spk": "N",
+"line": "n1",
+"hl": false
+},
+{
+"word": "eski",
+"start": 8.977,
+"end": 9.429,
+"spk": "N",
+"line": "n1",
+"hl": false
+},
+{
+"word": "bir",
+"start": 9.429,
+"end": 9.693,
+"spk": "N",
+"line": "n1",
+"hl": false
+},
+{
+"word": "konak.",
+"start": 9.693,
+"end": 10.145,
+"spk": "N",
+"line": "n1",
+"hl": false
+},
+{
+"word": "Ali",
+"start": 10.525,
+"end": 10.901,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "Rıza",
+"start": 10.901,
+"end": 11.277,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "Bey",
+"start": 11.277,
+"end": 11.497,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "ömrü",
+"start": 11.497,
+"end": 11.873,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "boyunca",
+"start": 11.873,
+"end": 12.406,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "rüşvet",
+"start": 12.406,
+"end": 12.782,
+"spk": "N",
+"line": "n2",
+"hl": true
+},
+{
+"word": "almamış,",
+"start": 12.782,
+"end": 13.315,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "doğruluğu",
+"start": 13.315,
+"end": 14.005,
+"spk": "N",
+"line": "n2",
+"hl": true
+},
+{
+"word": "yüzünden",
+"start": 14.005,
+"end": 14.538,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "memuriyeti",
+"start": 14.538,
+"end": 15.384,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "bırakmıştı.",
+"start": 15.384,
+"end": 16.074,
+"spk": "N",
+"line": "n2",
+"hl": false
+},
+{
+"word": "Ali",
+"start": 16.514,
+"end": 17.03,
+"spk": "H",
+"line": "h1",
+"hl": false
+},
+{
+"word": "Rıza,",
+"start": 17.03,
+"end": 17.547,
+"spk": "H",
+"line": "h1",
+"hl": false
+},
+{
+"word": "bu",
+"start": 17.547,
+"end": 17.848,
+"spk": "H",
+"line": "h1",
+"hl": false
+},
+{
+"word": "ev",
+"start": 17.848,
+"end": 18.149,
+"spk": "H",
+"line": "h1",
+"hl": false
+},
+{
+"word": "böyle",
+"start": 18.149,
+"end": 18.666,
+"spk": "H",
+"line": "h1",
+"hl": false
+},
+{
+"word": "geçinmez.",
+"start": 18.666,
+"end": 19.397,
+"spk": "H",
+"line": "h1",
+"hl": false
+},
+{
+"word": "Borçlar",
+"start": 19.397,
+"end": 19.913,
+"spk": "H",
+"line": "h1",
+"hl": true
+},
+{
+"word": "birikti.",
+"start": 19.913,
+"end": 20.645,
+"spk": "H",
+"line": "h1",
+"hl": false
+},
+{
+"word": "Merak",
+"start": 21.025,
+"end": 21.459,
+"spk": "A",
+"line": "a1",
+"hl": false
+},
+{
+"word": "etme",
+"start": 21.459,
+"end": 21.892,
+"spk": "A",
+"line": "a1",
+"hl": false
+},
+{
+"word": "Hayriye.",
+"start": 21.892,
+"end": 22.507,
+"spk": "A",
+"line": "a1",
+"hl": false
+},
+{
+"word": "Eski",
+"start": 22.507,
+"end": 22.941,
+"spk": "A",
+"line": "a1",
+"hl": false
+},
+{
+"word": "öğrencim",
+"start": 22.941,
+"end": 23.555,
+"spk": "A",
+"line": "a1",
+"hl": false
+},
+{
+"word": "Muzaffer",
+"start": 23.555,
+"end": 24.17,
+"spk": "A",
+"line": "a1",
+"hl": true
+},
+{
+"word": "bana",
+"start": 24.17,
+"end": 24.603,
+"spk": "A",
+"line": "a1",
+"hl": false
+},
+{
+"word": "iş",
+"start": 24.603,
+"end": 24.856,
+"spk": "A",
+"line": "a1",
+"hl": true
+},
+{
+"word": "verdi.",
+"start": 24.856,
+"end": 25.29,
+"spk": "A",
+"line": "a1",
+"hl": false
+},
+{
+"word": "Maaşı",
+"start": 25.67,
+"end": 26.044,
+"spk": "Y",
+"line": "y1",
+"hl": true
+},
+{
+"word": "iyi",
+"start": 26.044,
+"end": 26.308,
+"spk": "Y",
+"line": "y1",
+"hl": false
+},
+{
+"word": "mi",
+"start": 26.308,
+"end": 26.461,
+"spk": "Y",
+"line": "y1",
+"hl": false
+},
+{
+"word": "babacığım?",
+"start": 26.461,
+"end": 26.945,
+"spk": "Y",
+"line": "y1",
+"hl": false
+},
+{
+"word": "İyi",
+"start": 27.255,
+"end": 27.666,
+"spk": "A",
+"line": "a2",
+"hl": false
+},
+{
+"word": "kızım.",
+"start": 27.666,
+"end": 28.076,
+"spk": "A",
+"line": "a2",
+"hl": false
+},
+{
+"word": "Ama",
+"start": 28.076,
+"end": 28.487,
+"spk": "A",
+"line": "a2",
+"hl": false
+},
+{
+"word": "önce",
+"start": 28.487,
+"end": 28.897,
+"spk": "A",
+"line": "a2",
+"hl": false
+},
+{
+"word": "borçlar.",
+"start": 28.897,
+"end": 29.308,
+"spk": "A",
+"line": "a2",
+"hl": true
+},
+{
+"word": "Hep",
+"start": 29.688,
+"end": 29.981,
+"spk": "Y",
+"line": "y2",
+"hl": true
+},
+{
+"word": "önce",
+"start": 29.981,
+"end": 30.484,
+"spk": "Y",
+"line": "y2",
+"hl": false
+},
+{
+"word": "borçlar.",
+"start": 30.484,
+"end": 30.987,
+"spk": "Y",
+"line": "y2",
+"hl": false
+},
+{
+"word": "Kızların",
+"start": 31.367,
+"end": 31.901,
+"spk": "H",
+"line": "h5",
+"hl": false
+},
+{
+"word": "çeyizi",
+"start": 31.901,
+"end": 32.436,
+"spk": "H",
+"line": "h5",
+"hl": true
+},
+{
+"word": "de",
+"start": 32.436,
+"end": 32.656,
+"spk": "H",
+"line": "h5",
+"hl": false
+},
+{
+"word": "var,",
+"start": 32.656,
+"end": 32.876,
+"spk": "H",
+"line": "h5",
+"hl": false
+},
+{
+"word": "unutma.",
+"start": 32.876,
+"end": 33.41,
+"spk": "H",
+"line": "h5",
+"hl": false
+},
+{
+"word": "Unutmadım,",
+"start": 33.79,
+"end": 34.585,
+"spk": "A",
+"line": "a13",
+"hl": false
+},
+{
+"word": "Hayriye.",
+"start": 34.585,
+"end": 35.198,
+"spk": "A",
+"line": "a13",
+"hl": false
+},
+{
+"word": "Ben",
+"start": 35.198,
+"end": 35.451,
+"spk": "A",
+"line": "a13",
+"hl": false
+},
+{
+"word": "hiçbir",
+"start": 35.451,
+"end": 35.885,
+"spk": "A",
+"line": "a13",
+"hl": true
+},
+{
+"word": "şeyi",
+"start": 35.885,
+"end": 36.318,
+"spk": "A",
+"line": "a13",
+"hl": true
+},
+{
+"word": "unutmam.",
+"start": 36.318,
+"end": 36.932,
+"spk": "A",
+"line": "a13",
+"hl": false
+},
+{
+"word": "Hocam!",
+"start": 39.032,
+"end": 39.43,
+"spk": "M",
+"line": "m1",
+"hl": false
+},
+{
+"word": "Sizin",
+"start": 39.43,
+"end": 39.827,
+"spk": "M",
+"line": "m1",
+"hl": false
+},
+{
+"word": "gibi",
+"start": 39.827,
+"end": 40.225,
+"spk": "M",
+"line": "m1",
+"hl": false
+},
+{
+"word": "namuslu",
+"start": 40.225,
+"end": 40.789,
+"spk": "M",
+"line": "m1",
+"hl": true
+},
+{
+"word": "bir",
+"start": 40.789,
+"end": 41.021,
+"spk": "M",
+"line": "m1",
+"hl": false
+},
+{
+"word": "adam",
+"start": 41.021,
+"end": 41.418,
+"spk": "M",
+"line": "m1",
+"hl": false
+},
+{
+"word": "bu",
+"start": 41.418,
+"end": 41.65,
+"spk": "M",
+"line": "m1",
+"hl": false
+},
+{
+"word": "şirketin",
+"start": 41.65,
+"end": 42.214,
+"spk": "M",
+"line": "m1",
+"hl": false
+},
+{
+"word": "şerefidir.",
+"start": 42.214,
+"end": 42.943,
+"spk": "M",
+"line": "m1",
+"hl": true
+},
+{
+"word": "Estağfurullah.",
+"start": 43.323,
+"end": 44.09,
+"spk": "A",
+"line": "a3",
+"hl": false
+},
+{
+"word": "Ben",
+"start": 44.09,
+"end": 44.288,
+"spk": "A",
+"line": "a3",
+"hl": false
+},
+{
+"word": "işimi",
+"start": 44.288,
+"end": 44.771,
+"spk": "A",
+"line": "a3",
+"hl": true
+},
+{
+"word": "yaparım,",
+"start": 44.771,
+"end": 45.254,
+"spk": "A",
+"line": "a3",
+"hl": false
+},
+{
+"word": "o",
+"start": 45.254,
+"end": 45.452,
+"spk": "A",
+"line": "a3",
+"hl": false
+},
+{
+"word": "kadar.",
+"start": 45.452,
+"end": 45.793,
+"spk": "A",
+"line": "a3",
+"hl": false
+},
+{
+"word": "Size",
+"start": 46.173,
+"end": 46.514,
+"spk": "M",
+"line": "m5",
+"hl": false
+},
+{
+"word": "en",
+"start": 46.514,
+"end": 46.713,
+"spk": "M",
+"line": "m5",
+"hl": false
+},
+{
+"word": "güzel",
+"start": 46.713,
+"end": 47.054,
+"spk": "M",
+"line": "m5",
+"hl": false
+},
+{
+"word": "masayı",
+"start": 47.054,
+"end": 47.538,
+"spk": "M",
+"line": "m5",
+"hl": true
+},
+{
+"word": "ayırdım,",
+"start": 47.538,
+"end": 48.021,
+"spk": "M",
+"line": "m5",
+"hl": false
+},
+{
+"word": "hocam.",
+"start": 48.021,
+"end": 48.362,
+"spk": "M",
+"line": "m5",
+"hl": false
+},
+{
+"word": "Masa",
+"start": 48.742,
+"end": 49.113,
+"spk": "A",
+"line": "a14",
+"hl": false
+},
+{
+"word": "değil,",
+"start": 49.113,
+"end": 49.484,
+"spk": "A",
+"line": "a14",
+"hl": false
+},
+{
+"word": "iş",
+"start": 49.484,
+"end": 49.701,
+"spk": "A",
+"line": "a14",
+"hl": true
+},
+{
+"word": "önemli.",
+"start": 49.701,
+"end": 50.227,
+"spk": "A",
+"line": "a14",
+"hl": false
+},
+{
+"word": "Ali",
+"start": 53.807,
+"end": 54.196,
+"spk": "E",
+"line": "e1",
+"hl": false
+},
+{
+"word": "Rıza",
+"start": 54.196,
+"end": 54.585,
+"spk": "E",
+"line": "e1",
+"hl": false
+},
+{
+"word": "Amca...",
+"start": 54.585,
+"end": 54.974,
+"spk": "E",
+"line": "e1",
+"hl": false
+},
+{
+"word": "Babam",
+"start": 54.974,
+"end": 55.363,
+"spk": "E",
+"line": "e1",
+"hl": false
+},
+{
+"word": "öldü.",
+"start": 55.363,
+"end": 55.751,
+"spk": "E",
+"line": "e1",
+"hl": true
+},
+{
+"word": "Bana",
+"start": 55.751,
+"end": 56.14,
+"spk": "E",
+"line": "e1",
+"hl": false
+},
+{
+"word": "bir",
+"start": 56.14,
+"end": 56.367,
+"spk": "E",
+"line": "e1",
+"hl": false
+},
+{
+"word": "iş",
+"start": 56.367,
+"end": 56.594,
+"spk": "E",
+"line": "e1",
+"hl": true
+},
+{
+"word": "lazım.",
+"start": 56.594,
+"end": 56.983,
+"spk": "E",
+"line": "e1",
+"hl": false
+},
+{
+"word": "Muzaffer,",
+"start": 57.363,
+"end": 57.919,
+"spk": "A",
+"line": "a4",
+"hl": false
+},
+{
+"word": "bu",
+"start": 57.919,
+"end": 58.147,
+"spk": "A",
+"line": "a4",
+"hl": false
+},
+{
+"word": "çocuğa",
+"start": 58.147,
+"end": 58.703,
+"spk": "A",
+"line": "a4",
+"hl": false
+},
+{
+"word": "bir",
+"start": 58.703,
+"end": 58.932,
+"spk": "A",
+"line": "a4",
+"hl": false
+},
+{
+"word": "iş",
+"start": 58.932,
+"end": 59.16,
+"spk": "A",
+"line": "a4",
+"hl": true
+},
+{
+"word": "verelim.",
+"start": 59.16,
+"end": 59.716,
+"spk": "A",
+"line": "a4",
+"hl": true
+},
+{
+"word": "Sizin",
+"start": 60.096,
+"end": 60.407,
+"spk": "M",
+"line": "m2",
+"hl": false
+},
+{
+"word": "hatırınız",
+"start": 60.407,
+"end": 60.976,
+"spk": "M",
+"line": "m2",
+"hl": true
+},
+{
+"word": "için,",
+"start": 60.976,
+"end": 61.287,
+"spk": "M",
+"line": "m2",
+"hl": false
+},
+{
+"word": "hocam.",
+"start": 61.287,
+"end": 61.597,
+"spk": "M",
+"line": "m2",
+"hl": false
+},
+{
+"word": "Yarın",
+"start": 61.597,
+"end": 61.908,
+"spk": "M",
+"line": "m2",
+"hl": false
+},
+{
+"word": "başlasın.",
+"start": 61.908,
+"end": 62.348,
+"spk": "M",
+"line": "m2",
+"hl": false
+},
+{
+"word": "Bir",
+"start": 65.328,
+"end": 65.633,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "ayda",
+"start": 65.633,
+"end": 66.156,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "Leman",
+"start": 66.156,
+"end": 66.679,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "değişti.",
+"start": 66.679,
+"end": 67.42,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "Yeni",
+"start": 67.42,
+"end": 67.943,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "elbiseler,",
+"start": 67.943,
+"end": 68.902,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "inci",
+"start": 68.902,
+"end": 69.425,
+"spk": "N",
+"line": "n3",
+"hl": true
+},
+{
+"word": "kolye,",
+"start": 69.425,
+"end": 69.948,
+"spk": "N",
+"line": "n3",
+"hl": true
+},
+{
+"word": "ipek",
+"start": 69.948,
+"end": 70.471,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "eldiven.",
+"start": 70.471,
+"end": 71.212,
+"spk": "N",
+"line": "n3",
+"hl": false
+},
+{
+"word": "Leman,",
+"start": 71.592,
+"end": 72.013,
+"spk": "A",
+"line": "a5",
+"hl": false
+},
+{
+"word": "bu",
+"start": 72.013,
+"end": 72.259,
+"spk": "A",
+"line": "a5",
+"hl": false
+},
+{
+"word": "kolye",
+"start": 72.259,
+"end": 72.68,
+"spk": "A",
+"line": "a5",
+"hl": false
+},
+{
+"word": "senin",
+"start": 72.68,
+"end": 73.101,
+"spk": "A",
+"line": "a5",
+"hl": false
+},
+{
+"word": "maaşınla",
+"start": 73.101,
+"end": 73.873,
+"spk": "A",
+"line": "a5",
+"hl": true
+},
+{
+"word": "alınmaz.",
+"start": 73.873,
+"end": 74.47,
+"spk": "A",
+"line": "a5",
+"hl": false
+},
+{
+"word": "Hediye,",
+"start": 74.85,
+"end": 75.51,
+"spk": "E",
+"line": "e2",
+"hl": true
+},
+{
+"word": "amca.",
+"start": 75.51,
+"end": 75.976,
+"spk": "E",
+"line": "e2",
+"hl": false
+},
+{
+"word": "Siz",
+"start": 75.976,
+"end": 76.247,
+"spk": "E",
+"line": "e2",
+"hl": false
+},
+{
+"word": "merak",
+"start": 76.247,
+"end": 76.713,
+"spk": "E",
+"line": "e2",
+"hl": false
+},
+{
+"word": "etmeyin.",
+"start": 76.713,
+"end": 77.373,
+"spk": "E",
+"line": "e2",
+"hl": false
+},
+{
+"word": "Amca!",
+"start": 82.413,
+"end": 82.886,
+"spk": "E",
+"line": "e3",
+"hl": false
+},
+{
+"word": "Siz",
+"start": 82.886,
+"end": 83.163,
+"spk": "E",
+"line": "e3",
+"hl": false
+},
+{
+"word": "gitmemiş",
+"start": 83.163,
+"end": 83.833,
+"spk": "E",
+"line": "e3",
+"hl": true
+},
+{
+"word": "miydiniz?",
+"start": 83.833,
+"end": 84.504,
+"spk": "E",
+"line": "e3",
+"hl": false
+},
+{
+"word": "Kızım,",
+"start": 84.884,
+"end": 85.324,
+"spk": "A",
+"line": "a6",
+"hl": false
+},
+{
+"word": "bu",
+"start": 85.324,
+"end": 85.58,
+"spk": "A",
+"line": "a6",
+"hl": false
+},
+{
+"word": "yol",
+"start": 85.58,
+"end": 85.837,
+"spk": "A",
+"line": "a6",
+"hl": true
+},
+{
+"word": "yol",
+"start": 85.837,
+"end": 86.093,
+"spk": "A",
+"line": "a6",
+"hl": true
+},
+{
+"word": "değil.",
+"start": 86.093,
+"end": 86.533,
+"spk": "A",
+"line": "a6",
+"hl": true
+},
+{
+"word": "Rahmetli",
+"start": 86.533,
+"end": 87.156,
+"spk": "A",
+"line": "a6",
+"hl": false
+},
+{
+"word": "babana",
+"start": 87.156,
+"end": 87.779,
+"spk": "A",
+"line": "a6",
+"hl": false
+},
+{
+"word": "ne",
+"start": 87.779,
+"end": 88.035,
+"spk": "A",
+"line": "a6",
+"hl": false
+},
+{
+"word": "derim?",
+"start": 88.035,
+"end": 88.475,
+"spk": "A",
+"line": "a6",
+"hl": false
+},
+{
+"word": "Devir",
+"start": 88.855,
+"end": 89.294,
+"spk": "E",
+"line": "e4",
+"hl": true
+},
+{
+"word": "değişti,",
+"start": 89.294,
+"end": 89.917,
+"spk": "E",
+"line": "e4",
+"hl": true
+},
+{
+"word": "amca.",
+"start": 89.917,
+"end": 90.357,
+"spk": "E",
+"line": "e4",
+"hl": false
+},
+{
+"word": "Herkes",
+"start": 90.357,
+"end": 90.796,
+"spk": "E",
+"line": "e4",
+"hl": false
+},
+{
+"word": "böyle",
+"start": 90.796,
+"end": 91.235,
+"spk": "E",
+"line": "e4",
+"hl": false
+},
+{
+"word": "yaşıyor.",
+"start": 91.235,
+"end": 91.858,
+"spk": "E",
+"line": "e4",
+"hl": false
+},
+{
+"word": "Herkes",
+"start": 92.238,
+"end": 92.767,
+"spk": "A",
+"line": "a7",
+"hl": false
+},
+{
+"word": "yaşasın.",
+"start": 92.767,
+"end": 93.516,
+"spk": "A",
+"line": "a7",
+"hl": false
+},
+{
+"word": "Sen",
+"start": 93.516,
+"end": 93.824,
+"spk": "A",
+"line": "a7",
+"hl": true
+},
+{
+"word": "yaşama.",
+"start": 93.824,
+"end": 94.573,
+"spk": "A",
+"line": "a7",
+"hl": true
+},
+{
+"word": "Bu",
+"start": 95.323,
+"end": 95.582,
+"spk": "A",
+"line": "a8",
+"hl": false
+},
+{
+"word": "istifamdır,",
+"start": 95.582,
+"end": 96.398,
+"spk": "A",
+"line": "a8",
+"hl": true
+},
+{
+"word": "Muzaffer",
+"start": 96.398,
+"end": 97.028,
+"spk": "A",
+"line": "a8",
+"hl": false
+},
+{
+"word": "Bey.",
+"start": 97.028,
+"end": 97.287,
+"spk": "A",
+"line": "a8",
+"hl": false
+},
+{
+"word": "Bir",
+"start": 97.667,
+"end": 97.835,
+"spk": "M",
+"line": "m3",
+"hl": false
+},
+{
+"word": "kız",
+"start": 97.835,
+"end": 98.002,
+"spk": "M",
+"line": "m3",
+"hl": true
+},
+{
+"word": "yüzünden",
+"start": 98.002,
+"end": 98.41,
+"spk": "M",
+"line": "m3",
+"hl": false
+},
+{
+"word": "mi,",
+"start": 98.41,
+"end": 98.577,
+"spk": "M",
+"line": "m3",
+"hl": false
+},
+{
+"word": "hocam?",
+"start": 98.577,
+"end": 98.865,
+"spk": "M",
+"line": "m3",
+"hl": false
+},
+{
+"word": "Kız",
+"start": 99.245,
+"end": 99.469,
+"spk": "A",
+"line": "a9",
+"hl": false
+},
+{
+"word": "yüzünden",
+"start": 99.469,
+"end": 100.011,
+"spk": "A",
+"line": "a9",
+"hl": false
+},
+{
+"word": "değil.",
+"start": 100.011,
+"end": 100.395,
+"spk": "A",
+"line": "a9",
+"hl": false
+},
+{
+"word": "Aynaya",
+"start": 100.395,
+"end": 100.937,
+"spk": "A",
+"line": "a9",
+"hl": true
+},
+{
+"word": "bakabilmek",
+"start": 100.937,
+"end": 101.64,
+"spk": "A",
+"line": "a9",
+"hl": false
+},
+{
+"word": "için.",
+"start": 101.64,
+"end": 102.023,
+"spk": "A",
+"line": "a9",
+"hl": false
+},
+{
+"word": "Bu",
+"start": 102.403,
+"end": 102.594,
+"spk": "M",
+"line": "m4",
+"hl": false
+},
+{
+"word": "devirde",
+"start": 102.594,
+"end": 103.058,
+"spk": "M",
+"line": "m4",
+"hl": false
+},
+{
+"word": "namusla",
+"start": 103.058,
+"end": 103.522,
+"spk": "M",
+"line": "m4",
+"hl": true
+},
+{
+"word": "karın",
+"start": 103.522,
+"end": 103.85,
+"spk": "M",
+"line": "m4",
+"hl": false
+},
+{
+"word": "doymaz,",
+"start": 103.85,
+"end": 104.177,
+"spk": "M",
+"line": "m4",
+"hl": true
+},
+{
+"word": "hocam.",
+"start": 104.177,
+"end": 104.505,
+"spk": "M",
+"line": "m4",
+"hl": false
+},
+{
+"word": "Doymasın.",
+"start": 104.885,
+"end": 105.384,
+"spk": "A",
+"line": "a10",
+"hl": true
+},
+{
+"word": "Bugün",
+"start": 107.964,
+"end": 108.467,
+"spk": "A",
+"line": "a11",
+"hl": false
+},
+{
+"word": "istifa",
+"start": 108.467,
+"end": 109.179,
+"spk": "A",
+"line": "a11",
+"hl": true
+},
+{
+"word": "ettim.",
+"start": 109.179,
+"end": 109.682,
+"spk": "A",
+"line": "a11",
+"hl": false
+},
+{
+"word": "Ne?",
+"start": 111.802,
+"end": 112.056,
+"spk": "H",
+"line": "h2",
+"hl": false
+},
+{
+"word": "Bu",
+"start": 112.056,
+"end": 112.311,
+"spk": "H",
+"line": "h2",
+"hl": false
+},
+{
+"word": "evi",
+"start": 112.311,
+"end": 112.747,
+"spk": "H",
+"line": "h2",
+"hl": false
+},
+{
+"word": "dürüstlükle",
+"start": 112.747,
+"end": 113.547,
+"spk": "H",
+"line": "h2",
+"hl": true
+},
+{
+"word": "mi",
+"start": 113.547,
+"end": 113.801,
+"spk": "H",
+"line": "h2",
+"hl": false
+},
+{
+"word": "doyuracaksın?",
+"start": 113.801,
+"end": 114.783,
+"spk": "H",
+"line": "h2",
+"hl": false
+},
+{
+"word": "Ya",
+"start": 115.163,
+"end": 115.371,
+"spk": "Y",
+"line": "y3",
+"hl": false
+},
+{
+"word": "bayram",
+"start": 115.371,
+"end": 115.729,
+"spk": "Y",
+"line": "y3",
+"hl": false
+},
+{
+"word": "elbiselerimiz?",
+"start": 115.729,
+"end": 116.681,
+"spk": "Y",
+"line": "y3",
+"hl": true
+},
+{
+"word": "Elbise",
+"start": 117.061,
+"end": 117.709,
+"spk": "A",
+"line": "a12",
+"hl": false
+},
+{
+"word": "değil",
+"start": 117.709,
+"end": 118.166,
+"spk": "A",
+"line": "a12",
+"hl": false
+},
+{
+"word": "bu,",
+"start": 118.166,
+"end": 118.433,
+"spk": "A",
+"line": "a12",
+"hl": false
+},
+{
+"word": "kızım.",
+"start": 118.433,
+"end": 118.89,
+"spk": "A",
+"line": "a12",
+"hl": false
+},
+{
+"word": "Haysiyet.",
+"start": 118.89,
+"end": 119.538,
+"spk": "A",
+"line": "a12",
+"hl": true
+},
+{
+"word": "Haysiyetle",
+"start": 119.918,
+"end": 120.722,
+"spk": "H",
+"line": "h3",
+"hl": false
+},
+{
+"word": "kasabın",
+"start": 120.722,
+"end": 121.343,
+"spk": "H",
+"line": "h3",
+"hl": true
+},
+{
+"word": "borcu",
+"start": 121.343,
+"end": 121.781,
+"spk": "H",
+"line": "h3",
+"hl": true
+},
+{
+"word": "ödenmiyor,",
+"start": 121.781,
+"end": 122.584,
+"spk": "H",
+"line": "h3",
+"hl": false
+},
+{
+"word": "Ali",
+"start": 122.584,
+"end": 123.023,
+"spk": "H",
+"line": "h3",
+"hl": false
+},
+{
+"word": "Rıza!",
+"start": 123.023,
+"end": 123.461,
+"spk": "H",
+"line": "h3",
+"hl": false
+},
+{
+"word": "Anne,",
+"start": 124.021,
+"end": 124.454,
+"spk": "S",
+"line": "s1",
+"hl": false
+},
+{
+"word": "baba...",
+"start": 124.454,
+"end": 124.887,
+"spk": "S",
+"line": "s1",
+"hl": false
+},
+{
+"word": "Bir",
+"start": 124.887,
+"end": 125.14,
+"spk": "S",
+"line": "s1",
+"hl": false
+},
+{
+"word": "bankada",
+"start": 125.14,
+"end": 125.754,
+"spk": "S",
+"line": "s1",
+"hl": true
+},
+{
+"word": "iş",
+"start": 125.754,
+"end": 126.006,
+"spk": "S",
+"line": "s1",
+"hl": true
+},
+{
+"word": "buldum.",
+"start": 126.006,
+"end": 126.44,
+"spk": "S",
+"line": "s1",
+"hl": false
+},
+{
+"word": "Yarın",
+"start": 126.44,
+"end": 126.873,
+"spk": "S",
+"line": "s1",
+"hl": false
+},
+{
+"word": "başlıyorum.",
+"start": 126.873,
+"end": 127.667,
+"spk": "S",
+"line": "s1",
+"hl": false
+},
+{
+"word": "Aferin",
+"start": 129.787,
+"end": 130.375,
+"spk": "H",
+"line": "h4",
+"hl": false
+},
+{
+"word": "oğluma!",
+"start": 130.375,
+"end": 130.964,
+"spk": "H",
+"line": "h4",
+"hl": false
+},
+{
+"word": "Bu",
+"start": 130.964,
+"end": 131.206,
+"spk": "H",
+"line": "h4",
+"hl": false
+},
+{
+"word": "evin",
+"start": 131.206,
+"end": 131.622,
+"spk": "H",
+"line": "h4",
+"hl": false
+},
+{
+"word": "direği",
+"start": 131.622,
+"end": 132.21,
+"spk": "H",
+"line": "h4",
+"hl": true
+},
+{
+"word": "artık",
+"start": 132.21,
+"end": 132.626,
+"spk": "H",
+"line": "h4",
+"hl": false
+},
+{
+"word": "sensin.",
+"start": 132.626,
+"end": 133.041,
+"spk": "H",
+"line": "h4",
+"hl": false
+},
+{
+"word": "Baba,",
+"start": 133.421,
+"end": 133.857,
+"spk": "S",
+"line": "s2",
+"hl": false
+},
+{
+"word": "sen",
+"start": 133.857,
+"end": 134.111,
+"spk": "S",
+"line": "s2",
+"hl": false
+},
+{
+"word": "hiç",
+"start": 134.111,
+"end": 134.365,
+"spk": "S",
+"line": "s2",
+"hl": false
+},
+{
+"word": "üzülme.",
+"start": 134.365,
+"end": 134.982,
+"spk": "S",
+"line": "s2",
+"hl": true
+},
+{
+"word": "O",
+"start": 135.482,
+"end": 135.761,
+"spk": "N",
+"line": "n4",
+"hl": false
+},
+{
+"word": "akşam",
+"start": 135.761,
+"end": 136.239,
+"spk": "N",
+"line": "n4",
+"hl": false
+},
+{
+"word": "sofrada",
+"start": 136.239,
+"end": 136.917,
+"spk": "N",
+"line": "n4",
+"hl": false
+},
+{
+"word": "herkes",
+"start": 136.917,
+"end": 137.396,
+"spk": "N",
+"line": "n4",
+"hl": false
+},
+{
+"word": "Şevket'e",
+"start": 137.396,
+"end": 138.073,
+"spk": "N",
+"line": "n4",
+"hl": false
+},
+{
+"word": "baktı.",
+"start": 138.073,
+"end": 138.552,
+"spk": "N",
+"line": "n4",
+"hl": false
+},
+{
+"word": "Evin",
+"start": 138.552,
+"end": 139.03,
+"spk": "N",
+"line": "n4",
+"hl": false
+},
+{
+"word": "reisi",
+"start": 139.03,
+"end": 139.708,
+"spk": "N",
+"line": "n4",
+"hl": true
+},
+{
+"word": "değişmişti.",
+"start": 139.708,
+"end": 140.585,
+"spk": "N",
+"line": "n4",
+"hl": true
+}
+],
+"lines": [
+{
+"text": "Bu istifamdır, Muzaffer Bey.",
+"start": 0.0,
+"end": 1.964
+},
+{
+"text": "Bir kız yüzünden mi, hocam?",
+"start": 2.214,
+"end": 3.411
+},
+{
+"text": "Birkaç hafta önce. Bağlarbaşı, eski bir konak.",
+"start": 6.791,
+"end": 10.145
+},
+{
+"text": "Ali Rıza Bey ömrü boyunca rüşvet almamış, doğruluğu yüzünden memuriyeti bırakmıştı.",
+"start": 10.525,
+"end": 16.074
+},
+{
+"text": "Ali Rıza, bu ev böyle geçinmez. Borçlar birikti.",
+"start": 16.514,
+"end": 20.645
+},
+{
+"text": "Merak etme Hayriye. Eski öğrencim Muzaffer bana iş verdi.",
+"start": 21.025,
+"end": 25.29
+},
+{
+"text": "Maaşı iyi mi babacığım?",
+"start": 25.67,
+"end": 26.945
+},
+{
+"text": "İyi kızım. Ama önce borçlar.",
+"start": 27.255,
+"end": 29.308
+},
+{
+"text": "Hep önce borçlar.",
+"start": 29.688,
+"end": 30.987
+},
+{
+"text": "Kızların çeyizi de var, unutma.",
+"start": 31.367,
+"end": 33.41
+},
+{
+"text": "Unutmadım, Hayriye. Ben hiçbir şeyi unutmam.",
+"start": 33.79,
+"end": 36.932
+},
+{
+"text": "Hocam! Sizin gibi namuslu bir adam bu şirketin şerefidir.",
+"start": 39.032,
+"end": 42.943
+},
+{
+"text": "Estağfurullah. Ben işimi yaparım, o kadar.",
+"start": 43.323,
+"end": 45.793
+},
+{
+"text": "Size en güzel masayı ayırdım, hocam.",
+"start": 46.173,
+"end": 48.362
+},
+{
+"text": "Masa değil, iş önemli.",
+"start": 48.742,
+"end": 50.227
+},
+{
+"text": "Ali Rıza Amca... Babam öldü. Bana bir iş lazım.",
+"start": 53.807,
+"end": 56.983
+},
+{
+"text": "Muzaffer, bu çocuğa bir iş verelim.",
+"start": 57.363,
+"end": 59.716
+},
+{
+"text": "Sizin hatırınız için, hocam. Yarın başlasın.",
+"start": 60.096,
+"end": 62.348
+},
+{
+"text": "Bir ayda Leman değişti. Yeni elbiseler, inci kolye, ipek eldiven.",
+"start": 65.328,
+"end": 71.212
+},
+{
+"text": "Leman, bu kolye senin maaşınla alınmaz.",
+"start": 71.592,
+"end": 74.47
+},
+{
+"text": "Hediye, amca. Siz merak etmeyin.",
+"start": 74.85,
+"end": 77.373
+},
+{
+"text": "Amca! Siz gitmemiş miydiniz?",
+"start": 82.413,
+"end": 84.504
+},
+{
+"text": "Kızım, bu yol yol değil. Rahmetli babana ne derim?",
+"start": 84.884,
+"end": 88.475
+},
+{
+"text": "Devir değişti, amca. Herkes böyle yaşıyor.",
+"start": 88.855,
+"end": 91.858
+},
+{
+"text": "Herkes yaşasın. Sen yaşama.",
+"start": 92.238,
+"end": 94.573
+},
+{
+"text": "Bu istifamdır, Muzaffer Bey.",
+"start": 95.323,
+"end": 97.287
+},
+{
+"text": "Bir kız yüzünden mi, hocam?",
+"start": 97.667,
+"end": 98.865
+},
+{
+"text": "Kız yüzünden değil. Aynaya bakabilmek için.",
+"start": 99.245,
+"end": 102.023
+},
+{
+"text": "Bu devirde namusla karın doymaz, hocam.",
+"start": 102.403,
+"end": 104.505
+},
+{
+"text": "Doymasın.",
+"start": 104.885,
+"end": 105.384
+},
+{
+"text": "Bugün istifa ettim.",
+"start": 107.964,
+"end": 109.682
+},
+{
+"text": "Ne? Bu evi dürüstlükle mi doyuracaksın?",
+"start": 111.802,
+"end": 114.783
+},
+{
+"text": "Ya bayram elbiselerimiz?",
+"start": 115.163,
+"end": 116.681
+},
+{
+"text": "Elbise değil bu, kızım. Haysiyet.",
+"start": 117.061,
+"end": 119.538
+},
+{
+"text": "Haysiyetle kasabın borcu ödenmiyor, Ali Rıza!",
+"start": 119.918,
+"end": 123.461
+},
+{
+"text": "Anne, baba... Bir bankada iş buldum. Yarın başlıyorum.",
+"start": 124.021,
+"end": 127.667
+},
+{
+"text": "Aferin oğluma! Bu evin direği artık sensin.",
+"start": 129.787,
+"end": 133.041
+},
+{
+"text": "Baba, sen hiç üzülme.",
+"start": 133.421,
+"end": 134.982
+},
+{
+"text": "O akşam sofrada herkes Şevket'e baktı. Evin reisi değişmişti.",
+"start": 135.482,
+"end": 140.585
+}
+],
+"duration": 150.935
+}

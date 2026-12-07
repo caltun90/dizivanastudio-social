@@ -422,6 +422,17 @@ def music_bed(a, b, mode, seed=0):
             if i % 2 == 1: put(out, pluck(hz(walk[(i // 2) % len(walk)] + 7), 0.25, 0.5), t)
             if i % 16 == 12: put(out, musicbox(hz(DMIN[int(R.integers(4, 8))] + 12), 1.6, 0.5), t)
             t += beat; i += 1
+    elif mode == 'huzun':                                     # Yaprak Dökümü: yavaş piyano, la minör, dağılan bir aile
+        put(out, drone(d + 1.0, hz(45)) * 0.55, 0, 1.0)       # A2
+        prog = [(57, 60, 64), (53, 57, 60), (48, 52, 55), (52, 56, 59)]   # Am, F, C, E
+        beat = 0.95; t = 0.2; i = 0
+        while t < d - 0.5:
+            ch = prog[(i // 4) % 4]
+            if i % 4 == 0:
+                for m in ch: put(out, piano(hz(m - 12), 3.6, 0.42), t)
+            put(out, piano(hz(ch[i % 3] + 12), 2.4, 0.55 + 0.1 * R.random()), t)
+            if i % 8 == 6: put(out, musicbox(hz(ch[0] + 24), 2.0, 0.35), t + beat * .5)
+            t += beat; i += 1
     else:                                                     # sicak
         beat = 0.70; t = 0.25; i = 0; bar = 0
         while t < d - 0.4:
