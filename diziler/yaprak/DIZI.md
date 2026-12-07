@@ -26,17 +26,17 @@ Sonraki bölümlerde gerekirse: banka gişesi, suare (salon yeniden döşenmiş 
 
 ## 2. Karakterler (romandan)
 
-Konuşmacı kodu, görünüş (yumurta/diziler/yaprak/kadro.js; çizgi stilinde `karakter/yaprak-<ad>/`), ses (Gemini):
-- **A · Ali Rıza Bey:** aile reisi, eski mutasarrıf, katı ahlaklı, dürüst, içine kapanık, yorgun. Gri-mavi örgü, gri bıyık ve saç, tel gözlük, koyu takım, bordo kravat. Ses: Iapetus. Ağır, yavaş, alçak.
-- **H · Hayriye Hanım:** eşi. Kızlarını evlendirmek için her değişikliğe razı, kocasını parasızlıkla suçlar. Topuzlu, şallı, tombul. Ses: Gacrux.
-- **S · Şevket:** büyük oğul, bankacı, babasının en çok sevdiği; iyi niyetli ama zayıf. İnce bıyık, kırmızı kravat. Ses: Puck.
-- **F · Fikret:** büyük kız, ciddi, babası gibi düşünür; evin gidişine dayanamayıp Adapazarı'nda yaşlı, dul bir adamla evlenir (ilk yaprak). Topuz, gözlük, lila. Ses: Kore.
-- **Y · Leyla:** gözü dışarıda, eğlenceye ve paraya düşkün; sonunda zengin bir avukatın metresi olur. Kısa (bob) saç, pembe. Ses: Aoede.
-- **C · Necla:** Leyla'nın kardeşi; sıkıntıdan zengin bir Suriyeli (Abdülvahap) ile evlenir, adamın başka karıları çıkar. Uzun saç, turkuaz. Ses: Leda.
+Konuşmacı kodu, görünüş (çizgi stili, `karakter/yaprak-<ad>/`; eski yumurta kadrosu yumurta/diziler/yaprak/kadro.js), ses (Gemini, b01'den beri gemini-3.8-flash-tts; anlatıcı N: Sadaltager):
+- **A · Ali Rıza Bey:** aile reisi, eski mutasarrıf, katı ahlaklı, dürüst, içine kapanık, yorgun. Gri dalgalı saç, gri bıyık, yuvarlak gözlük, lacivert üç parça takım, bordo kravat, altın saat kösteği (pozlar: dur, uzgun, sert). Ses: Alnilam (gemini-3.8, canlı ve kararlı).
+- **H · Hayriye Hanım:** eşi. Kızlarını evlendirmek için her değişikliğe razı, kocasını parasızlıkla suçlar. Kır topuz, mürdüm elbise, bordo örgü şal, altın küpe, tombul. Ses: Kore.
+- **S · Şevket:** büyük oğul, bankacı, babasının en çok sevdiği; iyi niyetli ama zayıf. Koyu dalgalı saç, ince bıyık, lacivert takım, kırmızı kravat. Ses: Puck.
+- **F · Fikret:** büyük kız, ciddi, babası gibi düşünür; evin gidişine dayanamayıp Adapazarı'nda yaşlı, dul bir adamla evlenir (ilk yaprak). Siyah topuz, yuvarlak gözlük, lila uzun elbise, dantel yaka. Ses: (b01'de konuşmuyor).
+- **Y · Leyla:** gözü dışarıda, eğlenceye ve paraya düşkün; sonunda zengin bir avukatın metresi olur. Kahve bob saç, tüylü saç bandı, pembe 1920'ler elbisesi, uzun boncuk kolye. Ses: Laomedeia.
+- **C · Necla:** Leyla'nın kardeşi; sıkıntıdan zengin bir Suriyeli (Abdülvahap) ile evlenir, adamın başka karıları çıkar. Uzun dalgalı kestane saç, krem kurdele, turkuaz elbise, beyaz yaka. Ses: (b01'de konuşmuyor).
 - **Ayşe:** en küçük kız; konuşmaz, arka planda.
 - **R · Ferhunde:** Şevket'in bankadaki daktilocu arkadaşı, evli bir kadın; boşanıp Şevket'le evlenir, evi davetlere ve savurganlığa sürükler; Şevket hapse girince evi terk eder. Romanda Şevket'i ALDATMAZ. Siyah bob saç, kırmızı, krem şal. Ses: Callirrhoe.
-- **M · Muzaffer Bey:** Ali Rıza Bey'in eski öğrencisi, şirket sahibi; ona iş verir, Leman'la ilişkisi ortaya çıkınca Ali Rıza Bey istifa eder. Şişman, kara bıyık. Ses: Orus.
-- **E · Leman:** Ali Rıza Bey'in eski bir tanıdığının kızı, Leyla ile Necla'nın arkadaşı; Ali Rıza Bey'in aracılığıyla işe girer, patronuyla ilişkiye girer. Uzun kızıl saç, şeftali. Ses: Despina.
+- **M · Muzaffer Bey:** Ali Rıza Bey'in eski öğrencisi, şirket sahibi; ona iş verir, Leman'la ilişkisi ortaya çıkınca Ali Rıza Bey istifa eder. Şişman, kara taranmış saç, kalın kara bıyık, yuvarlak gözlük, kahverengi üç parça takım, altın köstek, yüzük. Ses: Sadachbia.
+- **E · Leman:** Ali Rıza Bey'in eski bir tanıdığının kızı, Leyla ile Necla'nın arkadaşı; Ali Rıza Bey'in aracılığıyla işe girer, patronuyla ilişkiye girer. Uzun bakır kızıl saç, yamalı gri hırka ve gri elbise (dur); süslü hali zümrüt yeşili elbise ve inci kolye (suslu). Ses: Autonoe.
 - **V · Abdülvahap:** zengin Suriyeli; önce Leyla'ya talip olur, Necla'yı görünce fikir değiştirir; başka karıları vardır. (Dizideki "Oğuz" değildir; isim ve kişilik romandan.) Ses: Algenib.
 - **N · Anlatıcı:** Achird. Kısa, şimdiki ya da geçmiş zaman, duyguyu söylemez.
 

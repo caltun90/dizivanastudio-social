@@ -54,3 +54,38 @@ def ef_donen_yay(o, t, t0, t1, mer, rx, ry, cam, hiz=1.6, renk=(255, 214, 64), n
         p = (c[0] + ax[0] * math.cos(ang), c[1] + ax[1] * math.sin(ang))
         d = yon * np.array([-ax[0] * math.sin(ang), ax[1] * math.cos(ang)]); d = d / (np.linalg.norm(d) + 1e-6)
         cv2.arrowedLine(o, (int(p[0]), int(p[1])), (int(p[0] + d[0] * 38), int(p[1] + d[1] * 38)), renk + (A,), kalin, cv2.LINE_AA, tipLength=1.0)
+
+
+_ABONE = {}
+
+
+def ef_abone(o, t, t0, t1, metin='yeni bölüm her gün 19:00', y=None):
+    """Ekran koordinatında soldan kayan abone bandı: kanal logosu (motor/logo.webp), kırmızı ABONE OL ve kısa metin."""
+    a = _fade(t, t0, t1, .25)
+    if a <= 0: return
+    H, W = o.shape[:2]
+    k = (W, H, metin)
+    if k not in _ABONE:
+        import os
+        from PIL import Image, ImageDraw
+        root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        s = W / 1080 if H > W else H / 1080 * .9
+        lg = int(110 * s)
+        logo = Image.open(os.path.join(root, 'motor', 'logo.webp')).convert('RGBA').resize((lg, lg))
+        m = Image.new('L', (lg, lg), 0); ImageDraw.Draw(m).ellipse([0, 0, lg - 1, lg - 1], fill=255); logo.putalpha(m)
+        e1 = etiket_img('ABONE OL', int(50 * s), (255, 255, 255), (214, 40, 40))
+        e2 = etiket_img(metin, int(40 * s), (255, 255, 255), (30, 22, 44))
+        w = lg + 18 + max(e1.shape[1], e2.shape[1]) + 10
+        h = max(lg, e1.shape[0] + e2.shape[0] + 8) + 10
+        im = np.zeros((h, w, 4), np.uint8)
+        im[(h - lg) // 2:(h - lg) // 2 + lg, 0:lg] = np.array(logo)
+        cv2.circle(im, (lg // 2, h // 2), lg // 2, (255, 255, 255, 255), max(3, int(5 * s)), cv2.LINE_AA)
+        x = lg + 18; y0 = (h - e1.shape[0] - e2.shape[0] - 8) // 2
+        for e, yy in ((e1, y0), (e2, y0 + e1.shape[0] + 8)):
+            over_paste(im, e, x + e.shape[1] / 2, yy + e.shape[0] / 2)
+        _ABONE[k] = im
+    im = _ABONE[k]
+    u = ease(min(1, (t - t0) / .35))
+    yy = (y if y is not None else (.86 if H > W else .12)) * H
+    cx = 30 + im.shape[1] / 2 - (1 - u) * (im.shape[1] + 60)
+    over_paste(o, im, cx, yy, a)
