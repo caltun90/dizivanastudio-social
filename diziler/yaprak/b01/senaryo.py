@@ -14,9 +14,9 @@ EP_NAME = 'İstifa'
 SEQ = [
     # 1 KANCA (yazıhane, sabah): istifa mektubu masaya
     ('scene', 1),
-    ('line', 'k1', 'A', 'Bu istifamdır, Muzaffer Bey.', ['istifamdır,'], 0.2),
-    ('line', 'k2', 'M', 'Bir kız yüzünden mi, hocam?', ['kız'], 0.3),
-    ('beat', 'title', 3.0),
+    ('line', 'k1', 'A', 'Bu istifamdır, Muzaffer Bey!', ['istifamdır,'], 0.2),
+    ('line', 'k2', 'M', 'Bir kız yüzünden mi, hocam?!', ['kız'], 0.3),
+    ('beat', 'title', 2.5),
     # 2 KONAK, sabah, birkaç hafta önce: borçlar, yeni iş
     ('scene', 2),
     ('line', 'n1', 'N', 'Birkaç hafta önce. Bağlarbaşı, eski bir konak.', ['Birkaç', 'hafta', 'önce.'], 0.3),
@@ -30,57 +30,57 @@ SEQ = [
     ('line', 'a13', 'A', 'Unutmadım, Hayriye. Ben hiçbir şeyi unutmam.', ['hiçbir', 'şeyi'], 0.4),
     # 3 YAZIHANE, gündüz: Muzaffer, Leman işe girer
     ('scene', 3),
-    ('beat', 'giris', 1.6),        # Ali Rıza Bey yazıhaneye girer, şapkasını asar
-    ('line', 'm1', 'M', 'Hocam! Sizin gibi namuslu bir adam bu şirketin şerefidir.', ['namuslu', 'şerefidir.'], 0.3),
+    ('beat', 'giris', 1.2),        # Ali Rıza Bey yazıhaneye girer, şapkasını asar
+    ('line', 'm1', 'M', 'Hocam! Sizin gibi namuslu bir adam bu şirketin şerefidir!', ['namuslu', 'şerefidir.'], 0.3),
     ('line', 'a3', 'A', 'Estağfurullah. Ben işimi yaparım, o kadar.', ['işimi'], 0.3),
     ('line', 'm5', 'M', 'Size en güzel masayı ayırdım, hocam.', ['masayı'], 0.3),
     ('line', 'a14', 'A', 'Masa değil, iş önemli.', ['iş'], 0.3),
-    ('beat', 'hesap', 2.0),        # Ali Rıza Bey defterin başında, kalemle hesap tutar
-    ('beat', 'kapi', 1.2),         # buzlu camlı kapı açılır, Leman girer
+    ('beat', 'hesap', 1.2),        # Ali Rıza Bey defterin başında, kalemle hesap tutar
+    ('beat', 'kapi', 1.0),         # buzlu camlı kapı açılır, Leman girer
     ('line', 'e1', 'E', 'Ali Rıza Amca... Babam öldü. Bana bir iş lazım.', ['öldü.', 'iş'], 0.3),
     ('line', 'a4', 'A', 'Muzaffer, bu çocuğa bir iş verelim.', ['iş', 'verelim.'], 0.3),
     ('line', 'm2', 'M', 'Sizin hatırınız için, hocam. Yarın başlasın.', ['hatırınız'], 0.3),
-    ('beat', 'ay', 2.6),           # kart: BİR AY SONRA; daktilo sesi
+    ('beat', 'ay', 1.8),           # kart: BİR AY SONRA; daktilo sesi
     # 4 YAZIHANE, bir ay sonra: Leman değişmiş
     ('scene', 4),
     ('line', 'n3', 'N', 'Bir ayda Leman değişti. Yeni elbiseler, inci kolye, ipek eldiven.', ['inci', 'kolye,'], 0.3),
     ('line', 'a5', 'A', 'Leman, bu kolye senin maaşınla alınmaz.', ['maaşınla'], 0.3),
     ('line', 'e2', 'E', 'Hediye, amca. Siz merak etmeyin.', ['Hediye,'], 0.35),
-    ('beat', 'aksam', 2.2),        # kart: O AKŞAM; lamba yanan yazıhane, Ali Rıza Bey gözlüğü için döner
+    ('beat', 'aksam', 1.6),        # kart: O AKŞAM; lamba yanan yazıhane, Ali Rıza Bey gözlüğü için döner
     # 5 YAZIHANE, gece: gördü
     ('scene', 5),
-    ('beat', 'gordu', 2.4),        # kapı aralığı: Muzaffer Leman'ın elini tutuyor; Ali Rıza Bey donar, gözlük kutusu düşer
+    ('beat', 'gordu', 1.8),        # kapı aralığı: Muzaffer Leman'ın elini tutuyor; Ali Rıza Bey donar, gözlük kutusu düşer
     ('line', 'e3', 'E', 'Amca! Siz gitmemiş miydiniz?', ['gitmemiş'], 0.3),
     ('line', 'a6', 'A', 'Kızım, bu yol yol değil. Rahmetli babana ne derim?', ['yol', 'değil.'], 0.3),
     ('line', 'e4', 'E', 'Devir değişti, amca. Herkes böyle yaşıyor.', ['Devir', 'değişti,'], 0.3),
-    ('line', 'a7', 'A', 'Herkes yaşasın. Sen yaşama.', ['Sen', 'yaşama.'], 0.6),
+    ('line', 'a7', 'A', 'Herkes yaşasın. Sen yaşama!', ['Sen', 'yaşama!'], 0.6),
     # 6 YAZIHANE, ertesi sabah: kanca yerine oturur
     ('scene', 6),
-    ('line', 'a8', 'A', 'Bu istifamdır, Muzaffer Bey.', ['istifamdır,'], 0.3),
-    ('line', 'm3', 'M', 'Bir kız yüzünden mi, hocam?', ['kız'], 0.3),
+    ('line', 'a8', 'A', 'Bu istifamdır, Muzaffer Bey!', ['istifamdır,'], 0.3),
+    ('line', 'm3', 'M', 'Bir kız yüzünden mi, hocam?!', ['kız'], 0.3),
     ('line', 'a9', 'A', 'Kız yüzünden değil. Aynaya bakabilmek için.', ['Aynaya'], 0.3),
     ('line', 'm4', 'M', 'Bu devirde namusla karın doymaz, hocam.', ['namusla', 'doymaz,'], 0.3),
-    ('line', 'a10', 'A', 'Doymasın.', ['Doymasın.'], 0.3),
-    ('beat', 'cikis', 2.2),        # şapkasını alır, çıkar; kapı kapanır
+    ('line', 'a10', 'A', 'Doymasın!', ['Doymasın!'], 0.3),
+    ('beat', 'cikis', 1.4),        # şapkasını alır, çıkar; kapı kapanır
     # 7 KONAK, akşam sofrası
     ('scene', 7),
     ('line', 'a11', 'A', 'Bugün istifa ettim.', ['istifa'], 0.1),
-    ('beat', 'sessiz', 2.0),       # kaşıklar durur, herkes ona bakar
+    ('beat', 'sessiz', 1.2),       # kaşıklar durur, herkes ona bakar
     ('line', 'h2', 'H', 'Ne? Bu evi dürüstlükle mi doyuracaksın?', ['dürüstlükle'], 0.3),
     ('line', 'y3', 'Y', 'Ya bayram elbiselerimiz?', ['elbiselerimiz?'], 0.3),
     ('line', 'a12', 'A', 'Elbise değil bu, kızım. Haysiyet.', ['Haysiyet.'], 0.3),
     ('line', 'h3', 'H', 'Haysiyetle kasabın borcu ödenmiyor, Ali Rıza!', ['kasabın', 'borcu'], 0.45),
-    ('line', 's1', 'S', 'Anne, baba... Bir bankada iş buldum. Yarın başlıyorum.', ['bankada', 'iş'], 0.1),
-    ('beat', 'bakis', 2.0),        # bütün başlar Şevket'e döner; Hayriye gülümser
-    ('line', 'h4', 'H', 'Aferin oğluma! Bu evin direği artık sensin.', ['direği'], 0.3),
+    ('line', 's1', 'S', 'Anne, baba! Bir bankada iş buldum. Yarın başlıyorum!', ['bankada', 'iş'], 0.1),
+    ('beat', 'bakis', 1.2),        # bütün başlar Şevket'e döner; Hayriye gülümser
+    ('line', 'h4', 'H', 'Aferin oğluma! Bu evin direği artık sensin!', ['direği'], 0.3),
     ('line', 's2', 'S', 'Baba, sen hiç üzülme.', ['üzülme.'], 0.4),
     ('line', 'n4', 'N', 'O akşam sofrada herkes Şevket\'e baktı. Evin reisi değişmişti.', ['reisi', 'değişmişti.'], 0.6),
-    ('beat', 'yaprak', 2.6),       # pencerede bahçeden bir yaprak düşer; Ali Rıza Bey masanın ucunda yalnız
+    ('beat', 'yaprak', 2.0),       # pencerede bahçeden bir yaprak düşer; Ali Rıza Bey masanın ucunda yalnız
     # 8 bitiş kartı
     ('scene', 8),
-    ('beat', 'end', 7.0),
+    ('beat', 'end', 6.0),
 ]
-VOICES = {'A': 'Iapetus', 'H': 'Gacrux', 'S': 'Puck', 'Y': 'Aoede', 'M': 'Orus', 'E': 'Despina', 'N': 'Achird'}
+VOICES = {'A': 'Alnilam', 'H': 'Kore', 'S': 'Puck', 'Y': 'Laomedeia', 'M': 'Sadachbia', 'E': 'Autonoe', 'N': 'Sadaltager'}   # 8 Aralik: daha canli sesler (Cem)
 NAMES = {'A': 'Ali Rıza', 'H': 'Hayriye', 'S': 'Şevket', 'Y': 'Leyla', 'M': 'Muzaffer', 'E': 'Leman', 'N': 'Anlatıcı'}
 _DIZI = ('Türkçe bir aile dramı çizgi dizisinden replikler seslendir; olay 1920lerin İstanbulunda, eski bir konakta ve bir yazıhanede geçiyor. '
          'Doğal, inandırıcı, abartısız; tiyatro gibi değil, gerçek bir aile gibi konuş. ')
@@ -109,17 +109,15 @@ GROUPS = {
     'na': dict(ids=['n1', 'n2'],
                style='Bir aile dramının anlatıcısı olarak, sakin, sıcak, ağırbaşlı ve hafif hüzünlü bir sesle oku. '
                      'Her paragraftan sonra belirgin biçimde, yaklaşık bir saniye dur:'),
-    'nc': dict(ids=['n4'],
-               style='Bir aile dramının anlatıcısı olarak, sakin, sıcak, ağırbaşlı ve hüzünlü bir sesle oku:'),
-    'nb': dict(ids=['n3'],
+    'nb': dict(ids=['n3', 'n4'],
               style='Bir aile dramının anlatıcısı olarak, sakin, sıcak, ağırbaşlı ve hafif hüzünlü bir sesle oku. '
                     'Her paragraftan sonra belirgin biçimde, yaklaşık bir saniye dur:'),
 }
-GAP_SCALE = 1.25
+GAP_SCALE = 0.8
 LINES = {it[1]: dict(id=it[1], spk=it[2], text=it[3], hl=it[4], gap=round(it[5] * GAP_SCALE, 2)) for it in SEQ if it[0] == 'line'}
 SEG_ALIAS = {'k1': 'a8', 'k2': 'm3'}      # kancadaki replikler 6. sahnedeki kayıtla aynı
 VOICE_FX = {}
-TEMPO = {'*': 0.98}
+TEMPO = {'*': 1.0}
 ABONE = [('a1', 0.3)]
 ABONE_END = 1.8
 

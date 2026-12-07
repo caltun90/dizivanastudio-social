@@ -45,18 +45,30 @@ def tts(name):
         text = g['style'] + "\n\n" + "\n".join(f"{NAMES[LINES[i]['spk']]}: {LINES[i]['text']}" for i in g['ids'])
         cfg = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
             {"speaker": NAMES[k], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICES[k]}}} for k in kinds]}}
+    parts = [{"text": text}]
+    if '3.8' in MODEL:                                        # 3.8 stil talimatini sesli okur: yalnizca duz metin; cok konusmacida her parcaya konusmaci
+        if len(kinds) == 1: parts = [{"text": "\n\n".join(LINES[i]['text'] for i in g['ids'])}]
+        else: parts = [{"text": LINES[i]['text'], "speechMetadata": {"speaker": NAMES[LINES[i]['spk']]}} for i in g['ids']]
     for attempt in range(3):
-        r = api(MODEL, {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg}})
+        r = api(MODEL, {"contents": [{"parts": parts}], "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": cfg}})
         c = r.get("candidates", [{}])[0]
         if "content" in c: break
         print("ses gelmedi:", name, c.get("finishReason"), str(r.get("promptFeedback", ""))[:200])
     else:
         raise SystemExit(f"TTS ses uretmedi: {name}")
-    part = c["content"]["parts"][0]["inlineData"]
-    m = re.search(r"rate=(\d+)", part.get("mimeType", "")); sr = int(m.group(1)) if m else SR
-    x = np.frombuffer(base64.b64decode(part["data"]), dtype="<i2").astype(np.float32) / 32768.0
-    assert sr == SR
-    return x
+    xs = []
+    for p in c["content"]["parts"]:
+        if "inlineData" not in p: continue
+        part = p["inlineData"]; raw = base64.b64decode(part["data"])
+        if raw[:4] == b"RIFF":                                # 3.8 WAV dondurur
+            y, sr = sf.read(io.BytesIO(raw), dtype="float32")
+            if y.ndim > 1: y = y.mean(axis=1)
+        else:
+            m = re.search(r"rate=(\d+)", part.get("mimeType", "")); sr = int(m.group(1)) if m else SR
+            y = np.frombuffer(raw, dtype="<i2").astype(np.float32) / 32768.0
+        assert sr == SR, sr
+        xs.append(y)
+    return np.concatenate(xs)
 
 
 def expected(name):

@@ -1,6 +1,6 @@
 # Yaprak Dökümü (dizivanastudio uyarlaması)
 
-Reşat Nuri Güntekin'in 1930 tarihli romanı **Yaprak Dökümü**'nden, örgü karakterlerle bölüm bölüm uyarlama. Cem 8 Aralık 2026'da istedi.
+Reşat Nuri Güntekin'in 1930 tarihli romanı **Yaprak Dökümü**'nden, çizgi stili karakterlerle (renk ve görünüş aynı) bölüm bölüm uyarlama. Cem 8 Aralık 2026'da istedi.
 
 ## 0. Telif ve "diziden hiçbir şey" kuralı (KESİN)
 
@@ -9,7 +9,7 @@ Reşat Nuri Güntekin'in 1930 tarihli romanı **Yaprak Dökümü**'nden, örgü 
   - **Dizide olup romanda olmayan isimler yasak:** Oğuz (romanda Abdülvahap), Tekin soyadı, Neyir, Sedef, Yaman, Ceyda, Cem, Tahsin, Cevriye, "Ferhunde Güven" soyadı. Ailenin soyadı hiç söylenmez.
   - **Dizide olup romanda olmayan olaylar yasak:** Ferhunde'nin Şevket'i aldatması (romanda aldatmaz), Oğuz'un entrikaları, Almanya'ya kaçış, günümüzde geçen her şey (araba, telefon, gece kulübü).
   - **Müzik:** dizinin jeneriği ya da herhangi bir parçası, ona benzeyen bir melodi bile yok. Müzik yalnızca `motor/ses.py` içindeki kodla üretilen kendi beste modlarımız.
-  - **Görüntü:** oyuncu yüzü, oyuncuya benzeyen karakter, dizinin logosu, yazı tipi, afiş düzeni yok. Karakterler kanalın örgü (amigurumi) karakterleridir, renkleri ve görünüşleri aşağıda.
+  - **Görüntü:** oyuncu yüzü, oyuncuya benzeyen karakter, dizinin logosu, yazı tipi, afiş düzeni yok. Karakterler çizgi stili karakterlerdir (renk ve görünüş aynı), renkleri ve görünüşleri aşağıda.
   - **Replikler:** dizinin hiçbir repliği ya da bilinen sözü kullanılmaz. Diyaloglar bizim yazdığımız özgün cümlelerdir; romanın metni de kelimesi kelimesine alınmaz (olaylar ve karakterler uyarlanır).
 - Romanın olay sırasına sadık kalınır. Emin olunmayan bir ayrıntı (kim, ne zaman, nerede) en az iki güvenilir roman özetinden doğrulanır; doğrulanamazsa o ayrıntı bölümde belirsiz bırakılır, uydurulmaz. 1 Ocak 2027'den sonra romanın serbest metni de kaynak olarak okunabilir.
 - Her açıklamanın sonunda: "Reşat Nuri Güntekin'in 1930 tarihli romanından uyarlanmıştır. Televizyon dizisiyle ilgisi yoktur." Başlık kartında küçük satır: "Reşat Nuri Güntekin'in romanından".
@@ -18,7 +18,7 @@ Reşat Nuri Güntekin'in 1930 tarihli romanı **Yaprak Dökümü**'nden, örgü 
 
 Cumhuriyet'in ilk yılları, İstanbul. Ali Rıza Bey'in ailesi Bağlarbaşı'nda eski, ahşap, bahçeli bir konakta oturur. Dönem eşyası: gaz lambası, gramofon, sedir, ahşap kafes, daktilo, tramvay sesi. Modernleşme ile eski ahlak çatışır: aile reisi doğrulukta direnir, aile parayı ve eğlenceyi seçer; çocuklar "yapraklar gibi" birer birer dökülür.
 
-Mekânlar (yumurta motoru, `yumurta/diziler/yaprak/ortak.js`):
+Mekânlar (çizgi stili, `arkaplan/yaprak-<ad>.png`; eski yumurta setleri `yumurta/diziler/yaprak/ortak.js`):
 - **KONAK** (x 0): salon ve sofra. Sedirli cumba penceresi (bahçe), uzun yemek masası, duvar saati, gaz lambası, kilim, giriş kapısı.
 - **YAZIHANE** (x 100): Muzaffer Bey'in şirketi. Büyük masa, kasa, daktilo masası (Leman), pencereden şehir, şapkalık, buzlu camlı kapı.
 - **SOKAK** (x 200): Bağlarbaşı'nda ahşap evler, arnavut kaldırımı, sokak lambası.
@@ -26,7 +26,7 @@ Sonraki bölümlerde gerekirse: banka gişesi, suare (salon yeniden döşenmiş 
 
 ## 2. Karakterler (romandan)
 
-Konuşmacı kodu, örgü görünüşü (yumurta/diziler/yaprak/kadro.js), ses (Gemini):
+Konuşmacı kodu, görünüş (yumurta/diziler/yaprak/kadro.js; çizgi stilinde `karakter/yaprak-<ad>/`), ses (Gemini):
 - **A · Ali Rıza Bey:** aile reisi, eski mutasarrıf, katı ahlaklı, dürüst, içine kapanık, yorgun. Gri-mavi örgü, gri bıyık ve saç, tel gözlük, koyu takım, bordo kravat. Ses: Iapetus. Ağır, yavaş, alçak.
 - **H · Hayriye Hanım:** eşi. Kızlarını evlendirmek için her değişikliğe razı, kocasını parasızlıkla suçlar. Topuzlu, şallı, tombul. Ses: Gacrux.
 - **S · Şevket:** büyük oğul, bankacı, babasının en çok sevdiği; iyi niyetli ama zayıf. İnce bıyık, kırmızı kravat. Ses: Puck.
