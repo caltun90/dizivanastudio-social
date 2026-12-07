@@ -13,6 +13,9 @@ Hicbir anahtar ekrana, dosyaya ya da depoya yazilmaz.
   python yayin.py planla <dikey_video_url> <saat_iso> <baslik> <metin_dosyasi>
         -> DIKEY videoyu o saate planlar (saat 'simdi' ise 5 dk sonraya)
   python yayin.py sil <post_id>
+  python yayin.py planla-sosyal <dikey_video_url> <saat_iso> <metin_dosyasi> [instagram,tiktok]
+        -> DIKEY videoyu Instagram Reels ve TikTok'a o saate planlar (yapay zeka etiketi acik). Saat EN_ERKEN'den once olamaz.
+  python yayin.py liste-sosyal [gun]                      -> Instagram ve TikTok'taki planli/gonderilmis gonderiler
   python yayin.py yt-kanal                                -> YouTube API ile kanal ve video sayisi
   python yayin.py yt-yukle <yatay_dosya> <baslik> <metin_dosyasi> <yayin_saati_iso | simdi> [etiketler] [oynatma_listesi_id]
         -> YATAY videoyu yukler. Saat verilirse ozel yuklenir ve o saatte yayinlanir; 'simdi' ise hemen herkese acik.
@@ -85,6 +88,47 @@ def buf_schedule(url, when, title, text):
     return r['post']
 
 
+# Yaprak Dokumu: roman 1 Ocak 2027'de kamu malı olur; bundan önceye hiçbir gönderi planlanmaz.
+EN_ERKEN = datetime.datetime.fromisoformat(os.environ.get('YAYIN_EN_ERKEN', '2027-01-01T00:00:00+03:00'))
+
+
+def buf_kanallar(servisler=('instagram', 'tiktok')):
+    org = buf('{ account { organizations { id name } } }')['account']['organizations'][0]
+    chs = buf('query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service isDisconnected } }', {'o': org['id']})['channels']
+    return org['id'], [c for c in chs if c['service'] in servisler]
+
+
+def buf_list_sosyal(days=30):
+    org, chs = buf_kanallar()
+    q = ('query($o: OrganizationId!, $c: [ChannelId!]!) { posts(first: 60, input: {organizationId: $o, sort: [], '
+         'filter: {channelIds: $c, status: [scheduled, sending, sent, error]}}) { edges { node { %s channelId } } } }' % POST_F)
+    nodes = [e['node'] for e in buf(q, {'o': org, 'c': [c['id'] for c in chs]})['posts']['edges']]
+    svc = {c['id']: c['service'] for c in chs}
+    for n in nodes: n['servis'] = svc.get(n.get('channelId'))
+    return nodes
+
+
+def buf_schedule_sosyal(url, when, text, servisler=('instagram', 'tiktok')):
+    dt = datetime.datetime.fromisoformat(when)
+    if dt < EN_ERKEN: raise SystemExit(f'Planlama reddedildi: {when} tarihi {EN_ERKEN.isoformat()} oncesi (telif).')
+    if dt < datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=5): raise SystemExit('Saat gecmis ya da cok yakin: ' + when)
+    org, chs = buf_kanallar(servisler)
+    if {c['service'] for c in chs} != set(servisler): raise SystemExit('Buffer kanali eksik: ' + json.dumps(chs, ensure_ascii=False))
+    q = ('mutation($i: CreatePostInput!) { createPost(input: $i) { __typename ... on PostActionSuccess { post { %s } } '
+         '... on InvalidInputError { message } ... on LimitReachedError { message } ... on UnexpectedError { message } '
+         '... on UnauthorizedError { message } ... on NotFoundError { message } ... on RestProxyError { message } } }' % POST_F)
+    sonuc = {}
+    for c in chs:
+        if c.get('isDisconnected'): raise SystemExit('Buffer kanali bagli degil: ' + c['service'])
+        meta = {'instagram': {'type': 'reel', 'shouldShareToFeed': True, 'isAiGenerated': True}} if c['service'] == 'instagram' else {'tiktok': {'isAiGenerated': True}}
+        inp = dict(channelId=c['id'], mode='customScheduled', schedulingType='automatic', dueAt=when, text=text, needsApproval=False, tagIds=[],
+                   assets=[{'video': {'url': url}}], metadata=meta)
+        r = buf(q, {'i': inp})['createPost']
+        if r['__typename'] != 'PostActionSuccess': raise SystemExit(f"Buffer {c['service']} planlama basarisiz: " + json.dumps(r, ensure_ascii=False))
+        sonuc[c['service']] = r['post']
+    return sonuc
+
+
 # ---------------- YouTube Data API ----------------
 _TOK = {}
 def yt_token():
@@ -111,7 +155,7 @@ def yt(method, path, body=None, params=None):
 
 def yt_upload(path, title, text, publish_at=None, playlist=None, tags=None):
     """parcali (resumable) yukleme. publish_at verilirse video ozel yuklenir ve o saatte yayinlanir."""
-    status = {'selfDeclaredMadeForKids': False, 'privacyStatus': 'private' if publish_at else 'public'}
+    status = {'selfDeclaredMadeForKids': False, 'privacyStatus': 'private' if publish_at else 'public', 'containsSyntheticMedia': True}
     meta = {'snippet': {'title': title[:100], 'description': text, 'categoryId': '1', 'defaultLanguage': 'tr', 'defaultAudioLanguage': 'tr'}, 'status': status}
     if tags: meta['snippet']['tags'] = [t.strip() for t in tags.split(',') if t.strip()]
     if publish_at:                                           # YouTube publishAt'i UTC ister
@@ -138,6 +182,8 @@ if __name__ == '__main__':
     if cmd == 'kanal': out(dict(zip(('org', 'kanal'), buf_channel())))
     elif cmd == 'liste': out(buf_list(int(a[1]) if len(a) > 1 else 3))
     elif cmd == 'planla': out(buf_schedule(a[1], a[2], a[3], rd(a[4])))
+    elif cmd == 'planla-sosyal': out(buf_schedule_sosyal(a[1], a[2], rd(a[3]), tuple(a[4].split(',')) if len(a) > 4 else ('instagram', 'tiktok')))
+    elif cmd == 'liste-sosyal': out(buf_list_sosyal(int(a[1]) if len(a) > 1 else 30))
     elif cmd == 'sil':
         out(buf('mutation($i: DeletePostInput!) { deletePost(input: $i) { __typename } }', {'i': {'id': a[1]}}))
     elif cmd == 'yt-kanal':
