@@ -7,7 +7,7 @@ Konusanlar: A Ali Riza, H Hayriye, S Sevket, Y Leyla, M Muzaffer, E Leman, N anl
 """
 import numpy as np
 
-TITLE = 'YAPRAK DÖKÜMÜ'
+TITLE = "ALİ RIZA BEY'İN EVİ"
 EP = '1. BÖLÜM'
 EP_NAME = 'İstifa'
 

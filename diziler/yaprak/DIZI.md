@@ -1,4 +1,6 @@
-# Yaprak Dökümü (dizivanastudio uyarlaması)
+# Ali Rıza Bey'in Evi (dizivanastudio uyarlaması)
+
+> **İsim kuralı (Cem, 8 Aralık 2026):** Dizinin adı "Ali Rıza Bey'in Evi". Romanın adı başlıkta, kapakta, etikette, hashtag'de ve videoda GEÇMEZ ("yaprak dökümü" TÜRKPATENT'te 2026/067196 ile AY SANAT adına tescilli). Açıklamada yalnızca: "Reşat Nuri Güntekin'in 1930 tarihli romanından uyarlanmıştır". Görsel: bölüm başına ChatGPT ile cümle başına bir sinematik kare (`bNN/kareler/`, `bNN/KARELER.md`), önemli anlar Gemini Veo ile hareketli (`bNN/veo/`), kurgu `motor/kurgu.py` + `bNN/kurgu.py`.
 
 Reşat Nuri Güntekin'in 1930 tarihli romanı **Yaprak Dökümü**'nden, çizgi stili karakterlerle (renk ve görünüş aynı) bölüm bölüm uyarlama. Cem 8 Aralık 2026'da istedi.
 
@@ -78,11 +80,11 @@ Dizi bitince (24 Ocak) bütün bölümlerin yatay hâlleri tek filmde birleşir 
 
 - Süre 2:30-2:55 (Shorts, Reels ve TikTok için 3:00 altı). Dikey 9:16 + yatay 16:9.
 - İlk 2 saniye kancası (KIT kural 16): bölümün en sert anından bir replik, kanca yazısı en fazla 5 kelime.
-- Başlık kartı: "Yaprak Dökümü" + "N. Bölüm: Ad" + küçük satır "Reşat Nuri Güntekin'in romanından".
+- Başlık kartı: "ALİ RIZA BEY'İN EVİ" + "N. Bölüm: Ad". Kaynak satırı yalnızca son kartta ve açıklamada: "Reşat Nuri Güntekin'in 1930 tarihli romanından uyarlanmıştır".
 - Sonda soru kartı ve "Bir sonraki bölümde: <ad>". "Yarın" denmez.
 - Ton: dram. Gülen yüz yalnızca gerçekten neşeli anlarda (davet, para sevinci); Ali Rıza Bey neredeyse hiç gülmez.
 - Müzik modları: `huzun` (yavaş piyano, la minör; ailenin dağılışı), `sicak` (konak sabahları), `gerilim` (yazıhane, banka, kasa), `gizem` (soru kartı), `sinsi` (dedikodu, entrika). `komik` bu dizide kullanılmaz.
-- Paylaşım saati: her gün 19:00 (Instagram Reels ve TikTok Buffer ile; YouTube Short ve yatay YouTube API ile). Başlık: "<olay cümlesi> | Yaprak Dökümü N. Bölüm".
+- Paylaşım saati: her gün 19:00 (Instagram Reels ve TikTok Buffer ile; YouTube Short ve yatay YouTube API ile). Başlık: "<olay cümlesi> | Ali Rıza Bey'in Evi N. Bölüm".
 
 ## 5. Süreklilik notları (her bölüm sonunda güncelle)
 
