@@ -7,3 +7,4 @@ chk*/
 **/voice/final.json
 *.tmp.mp4
 .env
+diziler/*/b*/out/
