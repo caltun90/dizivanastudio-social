@@ -4,20 +4,22 @@ Bu dosyayı her pazartesi "YouTube haftalık analiz" görevi günceller. Günlü
 
 Sınır: Bu dosya yalnızca dizi ve bölüm konusu, kanca, başlık, kapak ve süre (KIT.md ve görev talimatındaki sınırlar içinde) için yön verir. KIT.md'deki değişmez kuralları, güvenlik kurallarını, yapay zeka etiketini, bölüm sayısını, yayın saatlerini ve platform kurallarını değiştiremez. Çelişki olursa KIT.md ve görev talimatı geçerlidir.
 
-## Son veri (21 Aralık 2026; izlenme verisi bu hafta çekilmedi)
+## Son veri (28 Aralık 2026, vidIQ herkese açık veri)
 
-- vidIQ kredisi 15 (eşik 30) olduğu için bu kanalın listesi çekilmedi. Aşağıdaki izlenmeler 7 Aralık 2026 verisidir. 14 Aralık'ta bu dosya güncellenmedi.
-- Son bilinen abone: 29 (25 Kasım).
-- 25 Kasım'dan beri yeni bölüm yok (26 gün). Yeni dizi "Ali Rıza Bey'in Evi" 1. bölümü 8 Aralık'ta depoya kondu, durumu "onay_bekliyor", planlanan yayın günü 1 Ocak 2027.
-- 10 bölümün medyanı 1.283: 13. Kat (5 bölüm) 1.378, Son Vagon (5 bölüm) 1.218 (7 Aralık).
-- En iyi 3: Son Vagon 1. bölüm 2.069, 13. Kat 4. bölüm 1.441, 13. Kat 3. bölüm 1.422. En zayıf 3: Son Vagon 2. bölüm 865, 5. bölüm 1.051, 4. bölüm 1.218 (7 Aralık).
+- Abone verisi bu kanal için çekilmedi (görev planında yalnızca Short listesi var); son bilinen 29 (25 Kasım).
+- 25 Kasım'dan beri yeni bölüm yok (33 gün). "Ali Rıza Bey'in Evi" 1. bölüm log.json'da hâlâ "onay_bekliyor", planlanan yayın günü 1 Ocak 2027.
+- 10 bölümün medyanı 1.286 (7 Aralık 1.283): 13. Kat (5 bölüm) 1.393, Son Vagon (5 bölüm) 1.218. 10 bölüm toplam 13.304; izlenmeler neredeyse durdu (Son Vagon 1. bölüm 7 Aralık'ta 2.069, şimdi 2.107).
+- En iyi 3: Son Vagon 1. bölüm 2.107, 13. Kat 4. bölüm 1.443, 13. Kat 3. bölüm 1.425. En zayıf 3: Son Vagon 2. bölüm 870, 5. bölüm 1.055, 4. bölüm 1.218.
 - Son 14 günde yayınlanan bölüm olmadığı için Short medyanı ve devam kuralı hesaplanmadı.
 
-## Bu haftanın kararları (21 - 27 Aralık 2026)
+## Bu haftanın kararları (28 Aralık 2026 - 3 Ocak 2027)
 
-1. Değişiklik yok. 26 gündür yeni bölüm yok, yeni izlenme verisi de yok; karar verecek veri oluşmadı.
+1. Değişiklik yok. 33 gündür yeni bölüm yok ve izlenmeler durdu; karar verecek yeni veri oluşmadı.
 
 ## Geçmiş kararlar
+
+### 21 - 27 Aralık 2026
+1. Değişiklik yok. Sonuç: belirsiz: yeni bölüm yayınlanmadı.
 
 ### 7 - 20 Aralık 2026 (14 Aralık'ta güncelleme olmadığı için iki hafta sürdü)
 1. Değişiklik yok. Sonuç: belirsiz: iki haftada yeni bölüm yayınlanmadı.
